@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:02:10.975Z",
+  "generated_at": "2026-12-26T18:41:59.597Z",
   "items": [
     {
       "id": "45b67b94f6ba8a54",
@@ -3508,21 +3508,6 @@
       "forum": "foreign",
       "jurisdiction": "other",
       "type": "notice"
-    },
-    {
-      "id": "00e5d29a6e313f58",
-      "title": "Clarification Regarding Non-Issuance of Any “Certificate of Excellence” or Similar Certificate of Recognition, Approval or Empanelment by this Office to Any Private Person or Entity",
-      "url": "https://ipindia.gov.in/dynamic/news-details/163",
-      "source_id": "ipindia-news",
-      "published_at": "2026-11-26T18:30:00.000Z",
-      "fetched_at": "2026-12-20T11:47:52.222Z",
-      "right": [
-        "other"
-      ],
-      "forum": "ip-office",
-      "jurisdiction": "in",
-      "type": "notice",
-      "date_only": true
     },
     {
       "id": "81a4fa9571d0753e",
