@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:38:12.695Z",
+  "generated_at": "2026-12-26T20:36:07.714Z",
   "items": [
     {
       "id": "45b67b94f6ba8a54",
@@ -3494,20 +3494,6 @@
       "forum": "media",
       "jurisdiction": "in",
       "type": "commentary"
-    },
-    {
-      "id": "c847ebc4be5fbf14",
-      "title": "The Journal - November 2026",
-      "url": "https://www.iponz.govt.nz/news/the-journal-november-2026",
-      "source_id": "iponz",
-      "published_at": "2026-11-26T20:00:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice"
     },
     {
       "id": "81a4fa9571d0753e",
