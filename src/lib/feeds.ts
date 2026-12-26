@@ -10,7 +10,7 @@ import { RIGHTS, FORUMS, JURISDICTIONS, TYPES, type Right, type Forum, type Juri
 
 export const MAX_FEED_ITEMS = 100;
 
-/** Full web address, e.g. https://…github.io/ip-tracker-/judgments/x/ (feed readers need absolute links). */
+/** Full web address, e.g. https://ipunpacked.github.io/judgments/x/ (feed readers need absolute links). */
 export const absolute = (path: string) => new URL(url(path), import.meta.env.SITE).href;
 
 export interface FeedEntry {

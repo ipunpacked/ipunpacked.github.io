@@ -6,7 +6,7 @@ import { join, relative, sep } from 'node:path';
 import { readHead, buildSitemap, checkPages } from './lib/sitemap.mjs';
 
 // Must match "site" + "base" in astro.config.mjs.
-const SITE_ROOT = 'https://vivekchamp15795-cmyk.github.io/ip-tracker-/';
+const SITE_ROOT = 'https://ipunpacked.github.io/';
 const DIST = 'dist';
 
 async function* htmlFiles(dir) {

@@ -19,7 +19,7 @@ real entries of your own.
 2. **Fill in the top block** (between the two `---` lines). Keep the field names exactly as they
    are; change only what comes after the colon. Put text containing a colon in "double quotes".
    Dates are written `2026-12-20`.
-3. **Check it**: run `npm run dev` and open the page at http://localhost:4321/ip-tracker-/. If you
+3. **Check it**: run `npm run dev` and open the page at http://localhost:4321/. If you
    made a mistake, the terminal names the file and the field (for example *"official_url must be a
    full web address"*). Fix it and save; the page reloads by itself.
 

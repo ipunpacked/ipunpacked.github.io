@@ -5,7 +5,7 @@ import { join, relative, sep } from 'node:path';
 import { checkFeed } from './lib/check-feed.mjs';
 
 // Must match "site" + "base" in astro.config.mjs.
-const SITE = 'https://vivekchamp15795-cmyk.github.io/ip-tracker-/';
+const SITE = 'https://ipunpacked.github.io/';
 const DIST = 'dist';
 // 1 "everything" feed + 9 rights + 11 forums + 8 jurisdictions (see src/lib/taxonomy.ts)
 const EXPECTED_FEEDS = 29;

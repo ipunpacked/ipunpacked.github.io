@@ -8,7 +8,7 @@ const out = process.argv[2] ?? 'alert.md';
 const status = JSON.parse(await readFile('data/status.json', 'utf8'));
 const failing = longFailures(status);
 if (failing.length) {
-  await writeFile(out, alertBody(failing, Date.now(), 'https://vivekchamp15795-cmyk.github.io/ip-tracker-/'));
+  await writeFile(out, alertBody(failing, Date.now(), 'https://ipunpacked.github.io/'));
   console.log(`${failing.length} source(s) failing for 24 hours or more: ${failing.map((s) => s.id).join(', ')}`);
 } else {
   await rm(out, { force: true });

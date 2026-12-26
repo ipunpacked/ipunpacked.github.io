@@ -10,7 +10,7 @@ export const CORRECTIONS_EMAIL = 'svivek0909@gmail.com';
 // Replace with your name if you want it shown, e.g. 'Your Name'.
 export const EDITOR = 'Vivek Singh';
 
-/** Turns a site path like "live/" into a full link that includes the /ip-tracker-/ prefix. */
+/** Turns a site path like "live/" into a full link, including the site prefix if there is one. */
 export function url(path = ''): string {
   const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   return base + path.replace(/^\//, '');
@@ -39,7 +39,7 @@ export const footerNav: NavLink[] = [
   { label: 'RSS feeds', path: 'feeds/' },
 ];
 
-/** Full web address of a site path, e.g. https://…github.io/ip-tracker-/live/ (for canonical links, sharing tags, sitemaps). */
+/** Full web address of a site path, e.g. https://ipunpacked.github.io/live/ (for canonical links, sharing tags, sitemaps). */
 export function absoluteUrl(path = ''): string {
   return new URL(url(path), import.meta.env.SITE).href;
 }

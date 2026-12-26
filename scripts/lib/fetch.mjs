@@ -1,7 +1,7 @@
 // Polite fetching: every request says who we are, gives up after 20 seconds,
 // and turns failures into plain-English errors for data/status.json.
 
-export const USER_AGENT = 'IPUnpackedBot/1.0 (+https://vivekchamp15795-cmyk.github.io/ip-tracker-/about/)';
+export const USER_AGENT = 'IPUnpackedBot/1.0 (+https://ipunpacked.github.io/about/)';
 export const BOT_TOKEN = 'IPUnpackedBot'; // the name robots.txt rules would use for us
 export const TIMEOUT_MS = 20_000;
 
