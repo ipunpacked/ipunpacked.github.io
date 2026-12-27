@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:26:40.477Z",
+  "generated_at": "2026-12-27T07:53:44.336Z",
   "items": [
     {
       "id": "09c7a88a022eb9c9",
@@ -3719,20 +3719,6 @@
       "jurisdiction": "in",
       "type": "commentary",
       "date_only": true
-    },
-    {
-      "id": "df121ee4d4ed592c",
-      "title": "Can AI-generated ‘Brainrot’ characters qualify as copyright-protected works? Italian Court examines",
-      "url": "https://www.scconline.com/blog/post/2026/11/27/copyright-ai-generated-brainrot-characters-italian-court",
-      "source_id": "scc-ip",
-      "published_at": "2026-11-27T07:30:25.000Z",
-      "fetched_at": "2026-12-26T09:40:52.805Z",
-      "right": [
-        "copyright"
-      ],
-      "forum": "media",
-      "jurisdiction": "in",
-      "type": "commentary"
     },
     {
       "id": "81a4fa9571d0753e",
