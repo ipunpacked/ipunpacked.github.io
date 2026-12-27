@@ -1,21 +1,26 @@
 ---
 // Live wire: every item from the last 72 hours, newest first, grouped by day (in India),
+// or the 20 newest in a quiet spell (getLiveItems in src/lib/items.ts),
 // with filters for right, forum, jurisdiction and type that are kept in the page address.
 import Base from '../layouts/Base.astro';
 import ItemFeed from '../components/ItemFeed.astro';
-import { getRecentItems } from '../lib/items';
+import { getLiveItems } from '../lib/items';
 
-const items = getRecentItems(72);
+const { items, recent, quiet } = getLiveItems();
 ---
-<Base title="Live wire" description="Every new IP notice, judgment, rule and journal issue from the last 72 hours, newest first.">
+<Base title="Live wire" description="Every new IP notice, judgment, rule and journal issue, newest first.">
   <ItemFeed
     photo="live"
     heading="Live wire"
-    lead="Every new notice, judgment, rule and journal issue from the last 72 hours, newest first. Headlines link to the original source."
+    lead={`Every new notice, judgment, rule and journal issue${quiet ? '' : ' from the last 72 hours'}, newest first. Headlines link to the original source.`}
     items={items}
-    windowText="in the last 72 hours"
-    emptyTitle="Nothing in the last 72 hours"
+    windowText={quiet ? 'in the latest headlines' : 'in the last 72 hours'}
+    emptyTitle="Nothing in the last 30 days"
     emptyMessage="No new items have been collected recently. The status line above shows when sources were last checked."
     indexForSearch
-  />
+  >
+    {quiet && items.length > 0 && (
+      <p slot="head" class="meta">A quiet spell: {recent === 0 ? 'nothing new was' : recent === 1 ? 'only 1 item was' : `only ${recent} items were`} published in the last 72 hours, so this page shows the {items.length} latest headlines.</p>
+    )}
+  </ItemFeed>
 </Base>

@@ -30,6 +30,16 @@ export function getRecentItems(hours = 72, now = Date.now()): Item[] {
   return getItems().filter((i) => new Date(i.published_at).getTime() >= cutoff);
 }
 
+/**
+ * What the Live page lists: the last 72 hours. In a quiet spell (weekends, holidays) that can be
+ * almost nothing, so with fewer than 10 items it lists the 20 newest instead, and says so.
+ */
+export function getLiveItems(): { items: Item[]; recent: number; quiet: boolean } {
+  const recent = getRecentItems(72);
+  const quiet = recent.length < 10;
+  return { items: quiet ? getItems().slice(0, 20) : recent, recent: recent.length, quiet };
+}
+
 /** Readable name for a source id, taken from the status file; falls back to the id itself. */
 export function sourceName(id: string): string {
   return getStatus().sources.find((s) => s.id === id)?.name ?? id;

@@ -80,6 +80,7 @@ Dark (navy) is the default for everyone; a toggle switches to light, stored in l
   Its key entries and questions (src/content/ai-ip.json) follow the Key law changes rules; mark based_on_reports when the order or official text was not opened.
   Ideas may come from pry.bebhuvan.com, never its text, code or look (owner's request, 26 Dec 2026).
 - A tracking entry (src/content/tracking) can have a `deadline` date, shown on that issue's timeline only. No separate deadlines page or home-page box (owner's decision, 26 Dec 2026).
+- Live page: the last 72 hours; with fewer than 10 items there, the 20 newest headlines and a line saying so (owner's decision, 27 Dec 2026).
 - Dedupe by canonical URL, then by normalised title + date.
 - Collector must never crash the whole run because one source fails: log it in status.json.
 - Respect robots.txt; User-Agent "IPUnpackedBot/1.0 (+https://ipunpacked.github.io/about/)"; timeout 20s; 1 request per source per run.

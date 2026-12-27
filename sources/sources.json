@@ -251,6 +251,46 @@
       "finder": "bar-bulletin"
     },
     {
+      "id": "verdictum",
+      "name": "Verdictum (IP headlines only)",
+      "homepage": "https://www.verdictum.in/",
+      "url": "https://www.verdictum.in/google_feeds.xml",
+      "method": "rss",
+      "type": "commentary",
+      "right": [
+        "other"
+      ],
+      "detect_right": true,
+      "only_ip": true,
+      "include": "personality rights",
+      "exclude": "webinar|conference|\\bmoot\\b|internship|call for papers|vacanc|\\bquiz\\b",
+      "require_date": true,
+      "forum": "media",
+      "verify": true,
+      "jurisdiction": "in",
+      "note": "Checked 27 Dec 2026: its public all-news feed; headline and link only. robots.txt allows it."
+    },
+    {
+      "id": "iprmentlaw",
+      "name": "IPRMENTLAW (media and entertainment IP)",
+      "homepage": "https://iprmentlaw.com/",
+      "url": "https://iprmentlaw.com/feed/",
+      "method": "rss",
+      "type": "commentary",
+      "right": [
+        "other"
+      ],
+      "detect_right": true,
+      "only_ip": true,
+      "include": "weekly highlights|personality rights|\\bIP\\b",
+      "exclude": "webinar|conference|\\bmoot\\b|internship|call for papers|vacanc|\\bquiz\\b",
+      "require_date": true,
+      "forum": "media",
+      "verify": true,
+      "jurisdiction": "in",
+      "note": "Checked 27 Dec 2026: its public feed; headline and link only. robots.txt allows it."
+    },
+    {
       "id": "ipindia-rti",
       "name": "IP India RTI disclosures",
       "homepage": "https://ipindia.gov.in/pages/rti",
@@ -1295,8 +1335,8 @@
       "note": "Checked 26 Dec 2026: its public AI tag feed. Headline and link only. robots.txt allows it."
     },
     {
-      "id": "ipwatchdog-ai",
-      "name": "IPWatchdog (AI headlines only)",
+      "id": "ipwatchdog",
+      "name": "IPWatchdog",
       "homepage": "https://ipwatchdog.com/",
       "url": "https://ipwatchdog.com/feed/",
       "method": "rss",
@@ -1305,12 +1345,14 @@
         "other"
       ],
       "detect_right": true,
-      "only_ai_ip": true,
+      "only_ip": true,
+      "include": "\\bIP\\b|USPTO|\\bPTAB\\b|\\bCAFC\\b|Federal Circuit|inventor|fair use|training data",
+      "exclude": "webinar|conference|\\bmoot\\b|internship|call for papers|vacanc|\\bquiz\\b|holiday gifts|advertis|sponsored",
       "require_date": true,
       "forum": "media",
-      "jurisdiction": "us",
       "verify": true,
-      "note": "Checked 26 Dec 2026: its public feed. Headline and link only. robots.txt allows it."
+      "jurisdiction": "us",
+      "note": "Checked 27 Dec 2026: its public feed; headline and link only. All IP headlines since 27 Dec 2026 (AI ones only before). robots.txt allows it."
     },
     {
       "id": "chatgpt-eating",
