@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-27T03:50:06.810Z",
+  "generated_at": "2026-12-27T04:26:40.477Z",
   "items": [
+    {
+      "id": "09c7a88a022eb9c9",
+      "title": "When Courts Make Patent Law and the USPTO Takes It Even Further | IPWatchdog Unleashed",
+      "url": "https://ipwatchdog.com/2026/12/26/when-courts-make-patent-law-and-the-uspto-takes-it-even-further-ipwatchdog-unleashed",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-26T14:15:37.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
+      "id": "5fae697231b2b660",
+      "title": "Loan Agreement Mortgaging Film Rights Is Not Copyright Assignment; Lender Cannot Allege Infringement: Madras High Court",
+      "url": "https://www.verdictum.in/madras-high-court/loan-agreement-mortgaging-film-rights-not-copyright-assignment-1628467",
+      "source_id": "verdictum",
+      "published_at": "2026-12-26T05:10:45.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "copyright"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
+    {
+      "id": "49c6e3e94db76e29",
+      "title": "The Top 10 Patents of 2026: Brain-Computer Interface Takes Top Spot Ahead of Space Transportation, Quantum Correction Inventions",
+      "url": "https://ipwatchdog.com/2026/12/24/top-10-patents-of-2026-brain-computer-interface-takes-top-spot-ahead-of-space-transportation-quantum-correction-inventions",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-24T19:15:57.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
     {
       "id": "45b67b94f6ba8a54",
       "title": "Judge Chhabria grants Meta’s request to depose Prof. Tuhin Chakrabarty, co-author of contested “market dilution” paper. Controversy over funds from Susman Godrey firm.",
@@ -8,6 +50,20 @@
       "source_id": "chatgpt-eating",
       "published_at": "2026-12-24T15:21:17.000Z",
       "fetched_at": "2026-12-26T09:54:37.278Z",
+      "right": [
+        "copyright"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
+      "id": "6c1b40852c84cbc6",
+      "title": "What the Copyright Office’s 2026 Agenda Means for Rights Owners in the New Year",
+      "url": "https://ipwatchdog.com/2026/12/24/what-the-copyright-offices-2026-agenda-means-for-rights-owners-in-the-new-year",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-24T14:15:04.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
       "right": [
         "copyright"
       ],
@@ -73,6 +129,20 @@
       "date_only": true
     },
     {
+      "id": "e4f3b32007c59262",
+      "title": "2026 in Patents: 55-Inventor Patents, 337 Claims in One Patent, and More",
+      "url": "https://ipwatchdog.com/2026/12/23/2026-in-patents-55-inventor-patents-337-claims-in-one-patent-and-more",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-23T17:15:41.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
       "id": "26322eb60910ccc3",
       "title": "Elon Musk’s SpaceX Super Intelligence slammed with 5 copyright suits for 280-plus book authors. Stris & Maher ties for lead in filing AI copyright suits.",
       "url": "https://chatgptiseatingtheworld.com/2026/12/23/elon-musks-spacex-super-intelligence-slammed-with-5-copyright-suits-for-280-plus-book-authors-stris-maher-ties-for-lead-in-filing-ai-copyright-suits",
@@ -105,9 +175,9 @@
       "id": "b7b8e3e48919d47b",
       "title": "AI and Copyright in 2026: What We Learned and What’s Ahead",
       "url": "https://ipwatchdog.com/2026/12/23/ai-and-copyright-in-2026-what-we-learned-and-whats-ahead",
-      "source_id": "ipwatchdog-ai",
+      "source_id": "ipwatchdog",
       "published_at": "2026-12-23T14:15:40.000Z",
-      "fetched_at": "2026-12-26T09:54:37.278Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
       "right": [
         "copyright"
       ],
@@ -199,6 +269,20 @@
       ],
       "forum": "foreign",
       "jurisdiction": "eu",
+      "type": "commentary"
+    },
+    {
+      "id": "21692275fc807a42",
+      "title": "CAFC Holds Assignor Estoppel Does Not Require Assignee Reliance, Dyk Dissents",
+      "url": "https://ipwatchdog.com/2026/12/22/cafc-holds-assignor-estoppel-does-not-require-assignee-reliance-dyk-dissents",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-22T20:00:45.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
       "type": "commentary"
     },
     {
@@ -307,6 +391,20 @@
       "type": "commentary"
     },
     {
+      "id": "2c4eb23dab808bda",
+      "title": "The DTSA in 2026: Five Key Decisions on Damages, the Trade Secret Definition, Limitations, and RICO",
+      "url": "https://ipwatchdog.com/2026/12/22/the-dtsa-in-2026-five-key-decisions-on-damages-the-trade-secret-definition-limitations-and-rico",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-22T17:15:54.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "confidential"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
       "id": "2cbe1dc8fa0d808e",
       "title": "Public notes : Special Opportunity under Form TM-M",
       "url": "https://ipindia.gov.in/dynamic/news-details/176",
@@ -349,6 +447,20 @@
       "jurisdiction": "uk",
       "type": "notice",
       "updated": true
+    },
+    {
+      "id": "c254b08c72faeae6",
+      "title": "Twelve Days of Denials Part Two: A Holiday Twist on the USPTO’s Recent Approach to PTE",
+      "url": "https://ipwatchdog.com/2026/12/22/twelve-days-of-denials-part-two-a-holiday-twist-on-the-usptos-recent-approach-to-pte",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-22T14:15:28.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
     },
     {
       "id": "06eb3199570a037f",
@@ -459,6 +571,34 @@
       "fetched_at": "2026-12-26T09:54:37.278Z",
       "right": [
         "copyright"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
+      "id": "6f1255e0d382186f",
+      "title": "From $110.7 Million to $2: Judge Slashes Patent Infringement Damages Against Apple",
+      "url": "https://ipwatchdog.com/2026/12/21/from-110-7-million-to-2-judge-slashes-patent-infringement-damages-against-apple",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-21T21:17:26.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
+      "id": "a3cb960d40b9e489",
+      "title": "One Year Later, Part Three: Did Ex parte Desjardins Impact Patent Examiners?",
+      "url": "https://ipwatchdog.com/2026/12/21/one-year-later-part-three-did-ex-parte-desjardins-impact-patent-examiners",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-21T19:15:48.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "patent"
       ],
       "forum": "media",
       "jurisdiction": "us",
@@ -585,6 +725,20 @@
       "type": "commentary"
     },
     {
+      "id": "eba1d2c1c20e8308",
+      "title": "Year in Review: Key Patent Cases of 2026 and Implications for Practice",
+      "url": "https://ipwatchdog.com/2026/12/21/year-in-review-key-patent-cases-of-2026-and-implications-for-practice",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-21T13:15:16.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
       "id": "5ac41997928504b2",
       "title": "Madras High Court restrains Taiwanese firm from making, selling car that resembles Tata Sierra",
       "url": "https://www.barandbench.com/news/litigation/madras-high-court-restrains-taiwanese-firm-from-making-selling-car-that-resembles-tata-sierra",
@@ -697,6 +851,20 @@
       ],
       "forum": "media",
       "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
+      "id": "8ed3c5a7fd89e296",
+      "title": "IPRMENTLAW WEEKLY HIGHLIGHTS (December 14-20, 2026)",
+      "url": "https://iprmentlaw.com/2026/12/21/iprmentlaw-weekly-highlights-december-14-2026",
+      "source_id": "iprmentlaw",
+      "published_at": "2026-12-20T18:58:21.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
       "type": "commentary"
     },
     {
@@ -819,6 +987,20 @@
       "jurisdiction": "intl",
       "type": "notice",
       "date_only": true
+    },
+    {
+      "id": "d37788891a9cf226",
+      "title": "New Congress, Familiar Threats: What’s Next for Patent Litigation Funding?",
+      "url": "https://ipwatchdog.com/2026/12/20/new-congress-familiar-threats-whats-next-for-patent-litigation-funding",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-20T17:15:04.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
     },
     {
       "id": "f51d96f6ff581e77",
@@ -959,6 +1141,21 @@
       ],
       "forum": "foreign",
       "jurisdiction": "eu",
+      "type": "commentary"
+    },
+    {
+      "id": "ef0ad93bc0e1b85c",
+      "title": "Other Barks & Bites for Friday, December 18: Copyright Office Officially Separated From Library of Congress; C4IP Urges UKIPO to Drop FRAND Opinion Proposal; and U.S. Government Targets 93 Trademark Scam Websites",
+      "url": "https://ipwatchdog.com/2026/12/18/other-barks-december-18-2026",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-18T20:51:57.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "trademark",
+        "copyright"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
       "type": "commentary"
     },
     {
@@ -1784,6 +1981,20 @@
       "source_id": "bar-and-bench",
       "published_at": "2026-12-14T02:45:24.860Z",
       "fetched_at": "2026-12-26T07:53:00.748Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
+    {
+      "id": "49e93e04089d091d",
+      "title": "IPRMENTLAW WEEKLY HIGHLIGHTS (DEC 7-13, 2026)",
+      "url": "https://iprmentlaw.com/2026/12/14/iprmentlaw-weekly-highlights-dec-7-13-2026",
+      "source_id": "iprmentlaw",
+      "published_at": "2026-12-13T19:54:09.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
       "right": [
         "other"
       ],
@@ -2867,6 +3078,20 @@
       "type": "commentary"
     },
     {
+      "id": "d2ffe9f220a30176",
+      "title": "IPRMENTLAW Weekly Highlights (30th November to 6thDecember, 2026)",
+      "url": "https://iprmentlaw.com/2026/12/07/iprmentlaw-weekly-highlights-30thnovember-to-6thdecember-2026",
+      "source_id": "iprmentlaw",
+      "published_at": "2026-12-06T18:39:23.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
+    {
       "id": "7ddb5dc30f76c8c2",
       "title": "Novo Fale Conosco do INPI já está disponível para testes",
       "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/novo-fale-conosco-do-inpi-ja-esta-disponivel-para-testes",
@@ -3405,6 +3630,20 @@
       "jurisdiction": "other",
       "type": "notice",
       "lang": "fr"
+    },
+    {
+      "id": "5157702302584eb1",
+      "title": "IPRMENTLAW WEEKLY HIGHLIGHTS (NOV 23-29, 2026)",
+      "url": "https://iprmentlaw.com/2026/11/30/iprmentlaw-weekly-highlights-nov-23-29-2026",
+      "source_id": "iprmentlaw",
+      "published_at": "2026-11-29T18:45:29.000Z",
+      "fetched_at": "2026-12-27T04:26:40.477Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
     },
     {
       "id": "c8d00a6a4d3af7fb",
