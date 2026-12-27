@@ -1287,6 +1287,30 @@
       "found_at": "2026-12-26T07:48:46.753Z"
     },
     {
+      "id": "fb5aae481b4d0c84",
+      "parties": "4Twenty Lifestyle Llp & Ors v. Social Organics Private Limited",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-04",
+      "reported_on": null,
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark",
+        "copyright"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/154594610/"
+        }
+      ],
+      "found_by": [
+        "indiankanoon"
+      ],
+      "found_at": "2026-12-27T18:03:09.225Z"
+    },
+    {
       "id": "944f8977ffadd671",
       "parties": "Ashique Exports Pvt Ltd v. M/S.Varakar Speciality",
       "court": "Madras High Court",
