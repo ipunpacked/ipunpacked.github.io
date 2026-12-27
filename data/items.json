@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:03:12.115Z",
+  "generated_at": "2026-12-27T18:43:05.408Z",
   "items": [
     {
       "id": "be42da9244ac2ce2",
@@ -3816,21 +3816,6 @@
       "forum": "media",
       "jurisdiction": "us",
       "type": "commentary"
-    },
-    {
-      "id": "cd6628b5e4b75d55",
-      "title": "Rethinking Personality Rights In Age Of Non-Commercial Deepfakes",
-      "url": "https://www.livelaw.in/articles/rethinking-personality-rights-age-non-commercial-deepfakes-560419",
-      "source_id": "livelaw-ai",
-      "published_at": "2026-11-27T18:30:00.000Z",
-      "fetched_at": "2026-12-26T09:54:37.278Z",
-      "right": [
-        "other"
-      ],
-      "forum": "media",
-      "jurisdiction": "in",
-      "type": "commentary",
-      "date_only": true
     },
     {
       "id": "81a4fa9571d0753e",
