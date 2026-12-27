@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:26:30.602Z",
+  "generated_at": "2026-12-27T14:12:27.211Z",
   "items": [
     {
       "id": "be42da9244ac2ce2",
@@ -1420,6 +1420,20 @@
       "lang": "fr"
     },
     {
+      "id": "b3078fe4e40d79d8",
+      "title": "The Eastern District of Texas Discovers Patent Venue Transfers: Two Recent Decisions Suggest a Shift",
+      "url": "https://ipwatchdog.com/2026/12/17/eastern-district-of-texas-discovers-patent-venue-transfers-two-recent-decisions-suggest-a-shift",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-17T14:15:06.000Z",
+      "fetched_at": "2026-12-27T14:12:27.211Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
       "id": "b92ab4364c342e72",
       "title": "Decision: Trade mark disputes: unpaid costs orders",
       "url": "https://www.gov.uk/government/publications/trade-mark-disputes-unpaid-costs-orders",
@@ -2122,6 +2136,20 @@
       "lang": "pt"
     },
     {
+      "id": "1363d0ef7a2ea3e4",
+      "title": "‘Dilution Theory’ Is About Copyright’s Whole Purpose",
+      "url": "https://ipwatchdog.com/2026/12/13/dilution-theory-is-about-copyrights-whole-purpose",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-13T17:15:07.000Z",
+      "fetched_at": "2026-12-27T14:12:27.211Z",
+      "right": [
+        "copyright"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
       "id": "912be019c50e27cc",
       "title": "How Many Patent Attorneys and Patent Agents Are Active at the USPTO? About 18,900 in 2024",
       "url": "https://patentlyo.com/patent/2026/12/how-many-patent-attorneys-and-patent-agents-are-active-at-the-uspto-about-18700-in-2024.html",
@@ -2488,6 +2516,34 @@
       "type": "notice",
       "date_only": true,
       "lang": "pt"
+    },
+    {
+      "id": "afa527783e522296",
+      "title": "Where the PTAB Drew the Line: Five Buckets of AI Inventions One Year After Ex parte Desjardins",
+      "url": "https://ipwatchdog.com/2026/12/10/where-the-ptab-drew-the-line-five-buckets-of-ai-inventions-one-year-after-ex-parte-desjardins",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-10T17:15:55.000Z",
+      "fetched_at": "2026-12-27T14:12:27.211Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
+      "id": "5869406856e94858",
+      "title": "SCOTUS’ Monday Denials Include Challenges to PTAB Discretionary Denial Doctrine, Post-Remand Claim Construction Changes",
+      "url": "https://ipwatchdog.com/2026/12/10/scotus-monday-denials-include-challenges-to-ptab-discretionary-denial-doctrine-post-remand-claim-construction-changes",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-10T15:15:29.000Z",
+      "fetched_at": "2026-12-27T14:12:27.211Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
     },
     {
       "id": "16be43f1708cb005",
@@ -2911,6 +2967,20 @@
       ],
       "forum": "foreign",
       "jurisdiction": "eu",
+      "type": "commentary"
+    },
+    {
+      "id": "fdb313d37111c1b9",
+      "title": "Second Circuit Gives Publishers Second Chance in Copyright Suit Against OpenAI",
+      "url": "https://ipwatchdog.com/2026/12/07/second-circuit-publishers-second-chance-copyright-suit-against-openai",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-07T19:15:22.000Z",
+      "fetched_at": "2026-12-27T14:12:27.211Z",
+      "right": [
+        "copyright"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
       "type": "commentary"
     },
     {
@@ -3732,6 +3802,20 @@
       "jurisdiction": "other",
       "type": "notice",
       "date_only": true
+    },
+    {
+      "id": "55eb93b5d59f5fff",
+      "title": "One Year After Ex parte Desjardins at the PTAB: Did Squires’ Power Move Have Any Impact?",
+      "url": "https://ipwatchdog.com/2026/11/29/one-year-after-ex-parte-desjardins-at-the-ptab-did-squires-power-move-have-any-impact",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-11-29T17:15:31.000Z",
+      "fetched_at": "2026-12-27T14:12:27.211Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
     },
     {
       "id": "cd6628b5e4b75d55",
