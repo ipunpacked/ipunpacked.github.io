@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:50:36.861Z",
+  "generated_at": "2026-12-28T19:50:41.557Z",
   "items": [
     {
       "id": "9125c50b2d15ac81",
@@ -302,6 +302,22 @@
       "jurisdiction": "other",
       "type": "notice",
       "date_only": true
+    },
+    {
+      "id": "e0efb9a0c4b5afe8",
+      "title": "INPI orienta usuários sobre pagamento da GRU nos sistemas ia-Marcas e e-Marcas",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-orienta-usuarios-sobre-pagamento-da-gru-nos-sistemas-ia-marcas-e-e-marcas",
+      "source_id": "inpi-br",
+      "published_at": "2026-12-27T18:30:00.000Z",
+      "fetched_at": "2026-12-28T19:50:41.557Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true,
+      "lang": "pt"
     },
     {
       "id": "be42da9244ac2ce2",
