@@ -11,11 +11,13 @@ import type { PhotoId } from '../lib/photos';
 import { groupByDay, isIndia, sourceName } from '../lib/items';
 import { dayHeading, dayKeyDate } from '../lib/time';
 import type { Item } from '../lib/types';
+import type { Right } from '../lib/taxonomy';
 
 type Group = 'right' | 'forum' | 'jurisdiction' | 'type';
 
 interface Props {
   photo: PhotoId;           // the photograph behind the title (src/lib/photos.ts)
+  right?: Right;            // a /rights/ page: colours the banner
   heading: string;          // the page's H1
   lead: string;             // one sentence on what the page holds
   items: Item[];            // already chosen and sorted newest first
@@ -26,7 +28,7 @@ interface Props {
   indiaFirst?: boolean;     // true: Indian items under their own heading, then everywhere else
   indexForSearch?: boolean; // true on the Live wire only, so search doesn't list the same headline three times
 }
-const { photo, heading, lead, items, windowText, filters = ['right', 'forum', 'jurisdiction', 'type'], emptyTitle, emptyMessage, indiaFirst = false, indexForSearch = false } = Astro.props;
+const { photo, right, heading, lead, items, windowText, filters = ['right', 'forum', 'jurisdiction', 'type'], emptyTitle, emptyMessage, indiaFirst = false, indexForSearch = false } = Astro.props;
 const regions = (indiaFirst
   ? [
       { id: 'in-', heading: 'Latest headlines: India', days: groupByDay(items.filter(isIndia)) },
@@ -39,7 +41,7 @@ const showFilters = filters.length > 0 && items.length > 1;
 const countText = `${items.length} ${items.length === 1 ? 'item' : 'items'} ${windowText}`;
 ---
 <div class="item-feed" data-pagefind-body={indexForSearch ? '' : undefined} data-pagefind-filter={indexForSearch ? 'section:Live wire' : undefined}>
-  <PhotoBanner photo={photo}>
+  <PhotoBanner photo={photo} right={right}>
     <h1>{heading}</h1>
     <p class="lead">{lead}</p>
     <p class="meta" data-result-count data-count-label={windowText} aria-live="polite">{countText}</p>
@@ -128,7 +130,7 @@ const countText = `${items.length} ${items.length === 1 ? 'item' : 'items'} ${wi
     align-items: baseline;
     gap: var(--space-2);
     padding-bottom: var(--space-2);
-    border-bottom: 1px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
     font-size: var(--text-h3);
     line-height: var(--leading-h3);
   }

@@ -3,6 +3,7 @@
 // source gives them), and clearly labelled links. Only summaries the owner has
 // reviewed say what was decided; the short AI-assisted ones carry a label saying so.
 import RightBadge from './RightBadge.astro';
+import { rightClass } from '../lib/taxonomy';
 import type { RecentJudgment } from '../lib/found';
 import { dayKeyDate, formatIST } from '../lib/time';
 
@@ -13,7 +14,7 @@ const rights = j.rights.filter((r) => r !== 'other');
 const main = j.summary?.href ?? j.links[0].url;
 const day = j.decidedOn ?? j.reportedOn!;
 ---
-<article class:list={['judgment', { compact }]}>
+<article class:list={['judgment striped', rightClass(j.rights), { compact }]}>
   <p class="when">
     <span class="when-label">{j.decidedOn ? 'Decided' : 'Reported'}</span>
     <time datetime={day}>{dayKeyDate(day)}</time>

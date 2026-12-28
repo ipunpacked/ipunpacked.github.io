@@ -3,7 +3,8 @@
 import { SITE_NAME, CORRECTIONS_EMAIL, footerNav, url } from '../lib/site';
 const year = new Date().getFullYear();
 ---
-<footer class="site-footer">
+<div class="spectrum footer-band" aria-hidden="true"></div>
+<footer class="site-footer" data-theme="brand">
   <div class="container inner">
     <p class="disclaimer">
       {SITE_NAME} is for information only. It is not legal advice and does not create an advocate–client relationship.{' '}
@@ -29,10 +30,9 @@ const year = new Date().getFullYear();
 </footer>
 
 <style>
+  .footer-band { margin-top: var(--space-8); }
   .site-footer {
-    margin-top: var(--space-8);
     padding-block: var(--space-6);
-    border-top: 1px solid var(--rule);
   }
   .inner > * + * { margin-top: var(--space-3); }
   .disclaimer { font-size: var(--text-meta); line-height: var(--leading-meta); }

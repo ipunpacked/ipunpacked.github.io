@@ -3,7 +3,7 @@
 // Wide screens (1024px and up): the menu is a row of links.
 // Narrower screens: a "Menu" button opens the links in a panel. It works by keyboard,
 // closes with Escape (focus goes back to the button), and closes when you click outside it.
-// The header stays navy in the light theme too (data-theme="dark" on it).
+// The header is violet in both themes (data-theme="brand" on it).
 // Without JavaScript, the links simply show in a row that wraps, so nothing is ever hidden.
 import ThemeToggle from './ThemeToggle.astro';
 import { SITE_NAME, mainNav, url } from '../lib/site';
@@ -13,7 +13,7 @@ const here = Astro.url.pathname;
 const isCurrent = (path: string) => here.startsWith(url(path));
 const searchHref = url('search/');
 ---
-<header class="site-header" data-theme="dark">
+<header class="site-header" data-theme="brand">
   <div class="container bar">
     <a class="wordmark" href={url()}>{SITE_NAME}</a>
 
@@ -54,11 +54,11 @@ const searchHref = url('search/');
     </div>
   </div>
 </header>
+<div class="spectrum" aria-hidden="true"></div>
 
 <style>
   .site-header {
     position: relative;
-    border-bottom: 1px solid var(--rule);
     background: var(--paper);
   }
   .bar {
@@ -95,7 +95,7 @@ const searchHref = url('search/');
     gap: var(--space-2);
     min-height: var(--tap-min);
     padding: 0 var(--space-3);
-    border-radius: var(--radius-card);
+    border-radius: var(--radius-control);
     color: var(--ink);
     font-weight: 500;
     font-size: 0.9375rem;
@@ -144,7 +144,7 @@ const searchHref = url('search/');
     padding: 0 var(--space-3);
     background: var(--surface);
     border: 1px solid var(--rule);
-    border-radius: var(--radius-card);
+    border-radius: var(--radius-control);
     color: var(--ink);
     font-weight: 500;
     font-size: var(--text-meta);

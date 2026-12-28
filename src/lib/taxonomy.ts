@@ -16,7 +16,7 @@ export const RIGHTS = {
 export type Right = keyof typeof RIGHTS;
 
 /** Which colour token a right uses. Rights without their own colour share --other. */
-export function rightColour(right: Right): 'patent' | 'trademark' | 'copyright' | 'design' | 'gi' | 'other' {
+export function rightColour(right: Right): 'patent' | 'trademark' | 'copyright' | 'design' | 'gi' | 'plant' | 'other' {
   switch (right) {
     case 'patent':
     case 'trademark':
@@ -24,9 +24,16 @@ export function rightColour(right: Right): 'patent' | 'trademark' | 'copyright' 
     case 'design':
     case 'gi':
       return right;
+    case 'plant-varieties':
+      return 'plant';
     default:
       return 'other';
   }
+}
+
+/** The class that gives a headline its coloured stripe: its first specific right, or grey if it has none. */
+export function rightClass(rights: readonly Right[]): string {
+  return `right--${rightColour(rights.find((r) => r !== 'other') ?? 'other')}`;
 }
 
 export const FORUMS = {

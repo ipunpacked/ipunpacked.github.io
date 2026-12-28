@@ -1,47 +1,80 @@
 /*
-  Design tokens for IP Unpacked ("Chambers" look): the single place where colours, fonts and spacing are defined.
+  Design tokens for IP Unpacked ("Spectrum" look): the single place where colours, fonts and spacing are defined.
   Every other style uses these names (e.g. var(--accent)), so changing a value here changes the whole site.
   If you change one here, change it in CLAUDE.md too (and in src/lib/tokens.ts, which only feeds /styleguide/).
 
-  How dark/light works:
-  - Navy and gold (dark) is the site's own look, so it's what everyone sees first.
-  - Light (ivory) applies when the reader picks it on our toggle (data-theme="light" on <html>).
-  - data-theme can also be put on any element to force a theme inside it (the header stays navy this way).
+  How the themes work:
+  - Light is what everyone sees first. Dark applies when the reader picks it on our toggle (data-theme="dark" on <html>).
+  - "brand" is the violet used by the header, picture banners and footer, in both themes.
+  - data-theme can be put on any element to force a theme inside it.
 */
 
 :root,
-[data-theme="dark"] {
-  color-scheme: dark;
-  --paper: #0F1A2C;  /* page background */
-  --surface: #16243A;  /* cards, panels, filter bar */
-  --ink: #EEF0F4;  /* main text */
-  --muted: #A9B3C4;  /* meta text */
-  --rule: #2B3A52;  /* borders, dividers */
-  --accent: #DDB862;  /* gold: links, active filters, wordmark */
-  --alert: #FF9E7D;  /* stale-data warning, "new" dot */
-  --patent: #82B4FF;
-  --trademark: #BFA8FF;
-  --copyright: #62D4A4;
-  --design: #F892C1;
-  --gi: #F0AE82;
-  --other: #A9B3C4;
-}
-
 [data-theme="light"] {
   color-scheme: light;
-  --paper: #FBF8EF;  /* page background */
+  --paper: #FAFAFF;  /* page background */
   --surface: #FFFFFF;  /* cards, panels, filter bar */
-  --ink: #14213A;  /* main text */
-  --muted: #556075;  /* meta text */
-  --rule: #DCD5C3;  /* borders, dividers */
-  --accent: #7A5710;  /* gold: links, active filters, wordmark */
+  --ink: #1B1740;  /* main text */
+  --muted: #5B5780;  /* meta text */
+  --rule: #DDDAF0;  /* borders, dividers */
+  --accent: #4F35D2;  /* violet: links, buttons, active filters */
   --alert: #B5371A;  /* stale-data warning, "new" dot */
   --patent: #1D4ED8;
-  --trademark: #6D28D9;
-  --copyright: #04694C;
-  --design: #B01655;
-  --gi: #8A3D0C;
-  --other: #475569;
+  --trademark: #7C3AED;
+  --copyright: #047857;
+  --design: #BE185D;
+  --gi: #B45309;
+  --plant: #0F766E;
+  --other: #5B5780;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #12122B;
+  --surface: #1E1E42;
+  --ink: #F3F2FF;
+  --muted: #B4B2D6;
+  --rule: #34345F;
+  --accent: #7DD3FC;  /* sky blue */
+  --alert: #FF9E7D;
+}
+
+[data-theme="brand"] {
+  color-scheme: dark;
+  --paper: #2A1E6B;
+  --surface: #382A85;
+  --ink: #FFFFFF;
+  --muted: #D3CDF7;
+  --rule: #4F41A3;
+  --accent: #FFC83D;  /* yellow */
+  --alert: #FFB199;
+}
+
+/* Rights as text on a dark or violet background */
+[data-theme="dark"],
+[data-theme="brand"] {
+  --patent: #8AB4FF;
+  --trademark: #C4A7FF;
+  --copyright: #5EE0A8;
+  --design: #FF94C6;
+  --gi: #FFB77A;
+  --plant: #5FDDD0;
+  --other: #B4B2D6;
+}
+
+/* Rebuilt for every theme, so the focus outline always uses that theme's own accent. */
+:root,
+[data-theme] { --focus-ring: 2px solid var(--accent); }
+
+/* Rights as solid blocks with white text on them: the same in every theme */
+:root {
+  --patent-solid: #1D4ED8;
+  --trademark-solid: #7C3AED;
+  --copyright-solid: #047857;
+  --design-solid: #BE185D;
+  --gi-solid: #B45309;
+  --plant-solid: #0F766E;
+  --other-solid: #5B5780;
 }
 
 /* Everything below is the same in both themes. */
@@ -72,10 +105,10 @@
 
   /* Layout and shapes */
   --container: 1200px;
-  --radius-card: 3px;
+  --radius-card: 16px;    /* cards, tiles, pictures */
+  --radius-control: 14px; /* buttons, menu links, search box */
   --radius-pill: 8px;
   --tap-min: 44px;   /* smallest size for anything you click or tap */
-  --focus-ring: 2px solid var(--accent);
 
   /* Badge background: 12% of the right's colour mixed into the card colour */
   --tint: 12%;

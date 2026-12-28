@@ -35,17 +35,19 @@ Owner: an Indian lawyer and a beginner coder. Explain what you change in plain w
 /tests/                      node:test unit tests for scripts
 
 ## Design tokens
-Look: "Chambers" (navy and gold), chosen by the owner on 26 Dec 2026.
+Look: "Spectrum" (bright page, violet header, one colour per IP right), chosen by the owner on 28 Dec 2026; layout unchanged.
+Rounded shapes adapted from the owner's "Tandem" template by 8B; no template code, text, photos or fonts used.
 Colours (light / dark):
-  --paper #FBF8EF / #0F1A2C   --surface #FFFFFF / #16243A
-  --ink #14213A / #EEF0F4     --muted #556075 / #A9B3C4
-  --rule #DCD5C3 / #2B3A52    --accent #7A5710 / #DDB862 (gold)
+  --paper #FAFAFF / #12122B   --surface #FFFFFF / #1E1E42
+  --ink #1B1740 / #F3F2FF     --muted #5B5780 / #B4B2D6
+  --rule #DDDAF0 / #34345F    --accent #4F35D2 / #7DD3FC
+  Header, picture banners and footer (data-theme="brand", both themes): #2A1E6B with yellow #FFC83D
   --alert #B5371A / #FF9E7D
-  Rights: --patent #1D4ED8/#82B4FF  --trademark #6D28D9/#BFA8FF
-          --copyright #04694C/#62D4A4  --design #B01655/#F892C1
-          --gi #8A3D0C/#F0AE82  --other #475569/#A9B3C4
-  Rights are shown as coloured words, not pills. The header stays navy in both themes.
-Images: a picture behind the title of Home, each section page and each /rights/ page (PhotoBanner.astro), always on navy; one per Tracking issue.
+  Rights: --patent #1D4ED8/#8AB4FF  --trademark #7C3AED/#C4A7FF
+          --copyright #047857/#5EE0A8  --design #BE185D/#FF94C6
+          --gi #B45309/#FFB77A  --plant #0F766E/#5FDDD0  --other #5B5780/#B4B2D6
+  Each right's colour shows as its coloured word, a stripe beside headlines (first right listed; grey if none), its home page tile and its page banner.
+Images: a picture behind the title of Home, each section page and each /rights/ page (PhotoBanner.astro), always on violet (a right's own page: that right's colour); one per Tracking issue.
   Home and Judgments use real court photographs (free licence, caption and credit always shown). The rest are AI-generated and always
   labelled "AI-generated image": general scenes only, never a real court, person or brand, and no readable text. Details in src/lib/photos.ts,
   files in public/photos (webp). Never put a picture beside an individual judgment or headline (owner's decision, 26 Dec 2026).
@@ -53,9 +55,9 @@ Fonts: Libre Caslon Text 400 (headings), Figtree 400/500 (body/UI),
        IBM Plex Mono 400 (citations, case numbers). Self-hosted, font-display: swap.
 Type scale: H1 34/44, H2 24/34, H3 18/28, body 16/26, lead 18/28, meta 14/20, badge 13/20 (sentence case).
 Spacing: 4px base; steps 4 8 12 16 24 32 48 64. Container 1200px. 12-col grid; 8+4 on desktop.
-Breakpoints: 640, 1024, 1280. Cards: 1px --rule border, 3px radius, no shadows.
+Breakpoints: 640, 1024, 1280. Cards: 1px --rule border, 16px radius (14px on buttons), no shadows.
 Focus: 2px --accent outline, always visible. Tap targets >= 44px.
-Dark (navy) is the default for everyone; a toggle switches to light, stored in localStorage (data-theme on <html>).
+Light is the default for everyone; a toggle switches to dark, stored in localStorage (data-theme on <html>).
 
 ## Data rules
 - Every item: id (hash of canonical URL), title, url, source_id, published_at (ISO, IST shown),

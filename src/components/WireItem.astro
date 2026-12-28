@@ -6,6 +6,7 @@
 import RightBadge from './RightBadge.astro';
 import ForumBadge from './ForumBadge.astro';
 import TypeBadge from './TypeBadge.astro';
+import { rightClass } from '../lib/taxonomy';
 import type { Item } from '../lib/types';
 import { langOf } from '../lib/lang';
 import { formatIST, formatDateIST, isNew } from '../lib/time';
@@ -21,7 +22,7 @@ const { item, sourceName, forceNew, demoState } = Astro.props;
 const fresh = forceNew ?? isNew(item.published_at);
 ---
 <article
-  class="wire-item"
+  class:list={['wire-item striped', rightClass(item.right)]}
   data-wire-item
   data-published={item.published_at}
   data-new-fixed={forceNew === undefined ? undefined : String(forceNew)}
@@ -53,7 +54,7 @@ const fresh = forceNew ?? isNew(item.published_at);
     grid-template-columns: 1fr;
     align-items: start;
     gap: var(--space-1) var(--space-4);
-    padding-block: var(--space-3);
+    padding-block: var(--space-4);
     border-bottom: 1px solid var(--rule);
   }
   @media (min-width: 640px) {

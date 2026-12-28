@@ -50,8 +50,8 @@ const { rows } = Astro.props;
     padding: var(--space-3) var(--space-4);
   }
   .speed-row + .speed-row { border-top: 1px solid var(--rule); }
-  .thumb { width: 5rem; height: 5rem; object-fit: cover; border-radius: var(--radius-card); }
-  .speed { color: var(--accent); font-size: var(--text-meta); line-height: var(--leading-meta); }
+  .thumb { width: 5rem; height: 5rem; object-fit: cover; border-radius: var(--radius-control); }
+  .speed { width: fit-content; padding: 1px var(--space-3); border-radius: 999px; background: color-mix(in srgb, var(--accent) var(--tint), var(--surface)); color: var(--accent); font-weight: 500; font-size: var(--text-meta); line-height: var(--leading-meta); }
   .label { font-size: var(--text-h3); line-height: var(--leading-h3); }
   .label a { color: var(--ink); text-decoration: none; }
   .label a:hover { color: var(--accent); text-decoration: underline; }

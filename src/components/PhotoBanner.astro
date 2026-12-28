@@ -1,20 +1,23 @@
 ---
 // The picture behind a page's title, with its caption: a photographer's credit, or the words "AI-generated image".
-// - Always navy, in both themes (like the header), so the text stays readable.
-// - Phones: a strip of photo above the text. Wider screens: the photo fills the right side and fades into navy.
+// - Violet in both themes (like the header), so the text stays readable.
+// - Phones: a strip of photo above the text. Wider screens: the photo fills the right side and fades into violet.
+// - A right's own page uses that right's colour instead (the `right` setting).
 // - The text sits in the page's normal column; only the backdrop runs edge to edge.
 import { photos, commonsUrl, AI_LABEL, type Photo, type PhotoId } from '../lib/photos';
 import { url } from '../lib/site';
+import { rightClass, type Right } from '../lib/taxonomy';
 
 interface Props {
   photo: PhotoId;
   wide?: boolean;     // home page: a larger photo and more height
+  right?: Right;      // a /rights/ page: use this right's colour
   note?: string;      // extra words after the caption
 }
-const { photo, wide = false, note } = Astro.props;
+const { photo, wide = false, note, right } = Astro.props;
 const p: Photo = photos[photo];
 ---
-<div class:list={['banner', { wide, whole: p.whole }]} data-theme="dark">
+<div class:list={['banner', { wide, whole: p.whole, 'own-colour': right }, right && rightClass([right])]} data-theme="brand">
   <div class="backdrop" data-pagefind-ignore="all">
     <img
       src={url(`photos/${photo}-large.webp`)}
@@ -43,8 +46,10 @@ const p: Photo = photos[photo];
     isolation: isolate;
     margin-bottom: var(--space-6);
     padding-top: calc(var(--strip) + var(--space-3));
-    background: none;
+    background: none; /* the backdrop below paints the colour, edge to edge */
   }
+  /* White text only: the violet theme's yellow and lilac are too faint on some of these colours. */
+  .own-colour { --paper: var(--right-solid); --ink: #fff; --muted: #fff; --accent: #fff; --focus-ring: 2px solid #fff; }
   .wide { --strip: 176px; }
   .whole { --strip: 200px; }
   .backdrop {
@@ -54,7 +59,6 @@ const p: Photo = photos[photo];
     left: calc(50% - 50vw);
     width: 100vw;
     background: var(--paper);
-    border-bottom: 1px solid var(--accent);
   }
   .backdrop img {
     width: 100%;
@@ -96,14 +100,15 @@ const p: Photo = photos[photo];
     .wide .backdrop img { width: 52%; }
     /* A subject that only makes sense when most of it is visible: a narrower, taller view. */
     .whole .backdrop img { width: min(36%, 520px); }
-    /* On its own navy patch, so it stays readable over any photo. */
+    /* On its own solid patch, so it stays readable over any photo. */
     .credit {
       position: absolute;
       right: 0;
       bottom: 0;
       max-width: 42%;
       padding: var(--space-1) var(--space-2);
-      background: color-mix(in srgb, var(--paper) 88%, transparent);
+      background: var(--paper);
+      border-radius: var(--space-2) 0 0 0;
     }
   }
   @media (min-width: 1200px) {

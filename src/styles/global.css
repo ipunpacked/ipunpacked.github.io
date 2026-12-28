@@ -139,7 +139,37 @@ a:hover { text-decoration-thickness: 2px; }
 .badge--copyright { --badge: var(--copyright); }
 .badge--design    { --badge: var(--design); }
 .badge--gi        { --badge: var(--gi); }
+.badge--plant     { --badge: var(--plant); }
 .badge--other     { --badge: var(--other); }
+
+/* The colour of an IP right for stripes (--right) and solid blocks (--right-solid).
+   Usage: <article class="striped right--patent">. No specific right = grey. */
+.right--patent { --right: var(--patent); --right-solid: var(--patent-solid); }
+.right--trademark { --right: var(--trademark); --right-solid: var(--trademark-solid); }
+.right--copyright { --right: var(--copyright); --right-solid: var(--copyright-solid); }
+.right--design { --right: var(--design); --right-solid: var(--design-solid); }
+.right--gi { --right: var(--gi); --right-solid: var(--gi-solid); }
+.right--plant { --right: var(--plant); --right-solid: var(--plant-solid); }
+.right--other { --right: var(--other); --right-solid: var(--other-solid); }
+.striped { position: relative; padding-left: var(--space-4); }
+.striped::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: var(--space-4);
+  bottom: var(--space-4);
+  width: 5px;
+  border-radius: 999px;
+  background: var(--right, var(--other));
+}
+
+/* Thin band of the six rights' colours, under the header and above the footer */
+.spectrum {
+  height: 5px;
+  background: linear-gradient(to right,
+    var(--patent-solid) 0 16.66%, var(--trademark-solid) 0 33.33%, var(--copyright-solid) 0 50%,
+    var(--design-solid) 0 66.66%, var(--gi-solid) 0 83.33%, var(--plant-solid) 0);
+}
 
 /* Button: plain bordered button for secondary actions like "Clear filters".
    Add .button--primary for the one main action on a screen. */
@@ -151,7 +181,7 @@ a:hover { text-decoration-thickness: 2px; }
   min-height: var(--tap-min);
   padding: 0 var(--space-4);
   border: 1px solid var(--rule);
-  border-radius: var(--radius-card);
+  border-radius: var(--radius-control);
   background: var(--surface);
   color: var(--ink);
   font-weight: 500;

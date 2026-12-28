@@ -1,6 +1,7 @@
 ---
 // "Explore by right" on the home page: six picture tiles, each opening that right's own page.
 import { EXPLORE } from '../lib/explore';
+import { rightClass } from '../lib/taxonomy';
 import { url } from '../lib/site';
 ---
 <section class="explore" aria-labelledby="explore-heading">
@@ -11,7 +12,7 @@ import { url } from '../lib/site';
   <ul role="list">
     {EXPLORE.map((e) => (
       <li>
-        <a href={url(`rights/${e.right}/`)}>
+        <a class={rightClass([e.right])} href={url(`rights/${e.right}/`)}>
           <img
             src={url(`photos/right-${e.right}-small.webp`)}
             srcset={`${url(`photos/right-${e.right}-small.webp`)} 440w, ${url(`photos/right-${e.right}-large.webp`)} 889w`}
@@ -35,14 +36,13 @@ import { url } from '../lib/site';
     display: block;
     height: 100%;
     overflow: hidden;
-    border: 1px solid var(--rule);
     border-radius: var(--radius-card);
-    background: var(--surface);
-    color: var(--ink);
+    background: var(--right-solid);
+    color: #fff;
     font-weight: 500;
     text-decoration: none;
   }
-  a:hover { border-color: var(--accent); color: var(--accent); }
+  a:hover span { text-decoration: underline; text-underline-offset: 0.2em; }
   img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
   span { display: block; padding: var(--space-3); line-height: var(--leading-meta); }
 </style>

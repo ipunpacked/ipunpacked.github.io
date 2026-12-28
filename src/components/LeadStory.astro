@@ -6,6 +6,7 @@ import RightBadge from './RightBadge.astro';
 import PhotoBanner from './PhotoBanner.astro';
 import { sourceName } from '../lib/items';
 import { formatDateIST } from '../lib/time';
+import { rightClass } from '../lib/taxonomy';
 import type { Item } from '../lib/types';
 
 interface Props {
@@ -36,7 +37,7 @@ const isLong = (lead?.title.length ?? 0) > 130;
     {next.length > 0 && (
       <ul class="panels" role="list">
         {next.map((i) => (
-          <li>
+          <li class={rightClass(i.right)}>
             <h3 class="panel-title"><a class="tap" href={i.url} lang={i.lang}>{i.title}<span class="ext" aria-hidden="true">&nbsp;↗</span></a></h3>
             <p class="tags">
               {i.right.filter((r) => r !== 'other').map((r) => <RightBadge right={r} />)}
@@ -51,7 +52,7 @@ const isLong = (lead?.title.length ?? 0) > 130;
 </div>
 
 <style>
-  .kicker { font-family: var(--font-sans); font-weight: 500; font-size: var(--text-body); line-height: var(--leading-body); color: var(--accent); }
+  .kicker { font-family: var(--font-sans); font-weight: 500; font-size: var(--text-body); line-height: var(--leading-body); width: fit-content; padding: var(--space-1) var(--space-4); border-radius: 999px; background: var(--accent); color: var(--paper); }
   .headline {
     max-width: 24em;
     margin-top: var(--space-2);
@@ -72,16 +73,14 @@ const isLong = (lead?.title.length ?? 0) > 130;
     line-height: var(--leading-meta);
   }
 
-  /* Panels share hairlines: the grid's own colour shows through the 1px gaps. */
+  /* Each panel has a bar across the top in the colour of its IP right. */
   .panels {
     display: grid;
-    gap: 1px;
+    gap: var(--space-4);
     padding: 0;
     list-style: none;
-    background: var(--rule);
-    border: 1px solid var(--rule);
   }
-  .panels li { padding: var(--space-4) var(--space-5) var(--space-5); background: var(--surface); }
+  .panels li { padding: var(--space-4) var(--space-5) var(--space-5); background: var(--surface); border: 1px solid var(--rule); border-top: 5px solid var(--right); border-radius: var(--radius-card); }
   .panel-title {
     font-family: var(--font-sans);
     font-weight: 500;
