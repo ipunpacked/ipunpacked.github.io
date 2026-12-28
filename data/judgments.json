@@ -334,6 +334,30 @@
       "found_at": "2026-12-26T07:48:46.753Z"
     },
     {
+      "id": "43b0410813770a26",
+      "parties": "Troikaa Pharmaceuticals Ltd v. Protech Telelinks Pvt Ltd",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-17",
+      "reported_on": null,
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark",
+        "copyright"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/72868088/"
+        }
+      ],
+      "found_by": [
+        "indiankanoon"
+      ],
+      "found_at": "2026-12-28T02:27:19.156Z"
+    },
+    {
       "id": "9edc6b1322ddd8a0",
       "parties": "Pawan Kumar Mittal Proprietor of Shree Salasar Dev Basmati House v. J.R. Rice India Private Limited",
       "court": "Delhi High Court",
