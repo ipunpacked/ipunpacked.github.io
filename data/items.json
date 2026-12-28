@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-28T17:21:56.663Z",
+  "generated_at": "2026-12-28T17:32:36.353Z",
   "items": [
+    {
+      "id": "9125c50b2d15ac81",
+      "title": "The Trade Marks (Amendment) Bill, 2026: introduced in the Rajya Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/trade-e1228202654639PM.pdf?source=legislation",
+      "source_id": "parliament-bills",
+      "published_at": "2026-12-28T17:32:36.353Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "trademark"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
+      "type": "law",
+      "date_only": true
+    },
+    {
+      "id": "0f1e33d62a746d91",
+      "title": "The Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026: introduced in the Rajya Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/GI-e1228202653741PM.pdf?source=legislation",
+      "source_id": "parliament-bills",
+      "published_at": "2026-12-28T17:32:36.353Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "gi"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
+      "type": "law",
+      "date_only": true
+    },
+    {
+      "id": "4033cfb3ab4eb490",
+      "title": "The Designs (Amendment) Bill, 2026: introduced in the Rajya Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/design-e1228202654041PM.pdf?source=legislation",
+      "source_id": "parliament-bills",
+      "published_at": "2026-12-28T17:32:36.353Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "design"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
+      "type": "law",
+      "date_only": true
+    },
     {
       "id": "47815f9524949af8",
       "title": "IP Yatra Panel Discussion : RESCHEDULED",
@@ -17,6 +62,20 @@
       "date_only": true
     },
     {
+      "id": "77bcdcd43148b3b7",
+      "title": "Centre’s Trade Marks Bill Proposes Smell, Sound Marks And ₹5 Crore Damages",
+      "url": "https://lawchakra.in/legal-updates/trade-marks-bill-2026",
+      "source_id": "lawchakra",
+      "published_at": "2026-12-28T14:53:40.000Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "trademark"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
+    {
       "id": "5f9f5382b7c78e53",
       "title": "Supreme Court Seeks Teva’s Response to Challenge Over ANDA Patent Infringement Standard",
       "url": "https://ipwatchdog.com/2026/12/28/supreme-court-seeks-tevas-response-to-challenge-over-anda-patent-infringement-standard",
@@ -28,6 +87,20 @@
       ],
       "forum": "media",
       "jurisdiction": "us",
+      "type": "commentary"
+    },
+    {
+      "id": "b05f6cb766e8523d",
+      "title": "Trademark for smells and sounds; trademarks as collateral for loans: Centre introduces bill in Rajya Sabha",
+      "url": "https://www.barandbench.com/news/law-policy/trademark-for-smells-and-sounds-trademarks-as-collateral-for-loans-centre-introduces-bill-in-rajya-sabha",
+      "source_id": "bar-and-bench-all",
+      "published_at": "2026-12-28T13:46:00.000Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "trademark"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
       "type": "commentary"
     },
     {
@@ -4137,6 +4210,51 @@
       "date_only": true
     },
     {
+      "id": "5bfe38e5be715ea0",
+      "title": "The Tribunals Reforms Bill, 2026: passed by the Rajya Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20Tribunal8102026124202PM.pdf?source=legislation&stage=passed-rs",
+      "source_id": "parliament-bills",
+      "published_at": "2026-08-10T18:30:00.000Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "other"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
+      "type": "law",
+      "date_only": true
+    },
+    {
+      "id": "156b5c02e2429b4a",
+      "title": "The Tribunals Reforms Bill, 2026: introduced in the Lok Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20Tribunal8102026124202PM.pdf?source=legislation",
+      "source_id": "parliament-bills",
+      "published_at": "2026-08-09T18:30:00.000Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "other"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
+      "type": "law",
+      "date_only": true
+    },
+    {
+      "id": "266d1f35ae0c968d",
+      "title": "The Tribunals Reforms Bill, 2026: passed by the Lok Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/passed810202625411PM.pdf?source=legislation",
+      "source_id": "parliament-bills",
+      "published_at": "2026-08-09T18:30:00.000Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "other"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
+      "type": "law",
+      "date_only": true
+    },
+    {
       "id": "43b87c621fd4db43",
       "title": "Serbia Joins the Geneva Act of the Lisbon Agreement",
       "url": "https://www.wipo.int/en/web/lisbon-system/w/news/2026/serbia-joins-the-geneva-act-of-the-lisbon-agreement",
@@ -4267,6 +4385,51 @@
       ],
       "forum": "treaty",
       "jurisdiction": "intl",
+      "type": "law",
+      "date_only": true
+    },
+    {
+      "id": "0f2025741a09750e",
+      "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026: passed by the Rajya Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20jan%20vishwas327202622259PM.pdf?source=legislation&stage=passed-rs",
+      "source_id": "parliament-bills",
+      "published_at": "2026-04-01T18:30:00.000Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "other"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
+      "type": "law",
+      "date_only": true
+    },
+    {
+      "id": "1316488b83c20767",
+      "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026: passed by the Lok Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/E%20as%20passed422026101130AM.pdf?source=legislation",
+      "source_id": "parliament-bills",
+      "published_at": "2026-03-31T18:30:00.000Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "other"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
+      "type": "law",
+      "date_only": true
+    },
+    {
+      "id": "a26f411916398cb0",
+      "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026: introduced in the Lok Sabha",
+      "url": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As%20intro%20jan%20vishwas327202622259PM.pdf?source=legislation",
+      "source_id": "parliament-bills",
+      "published_at": "2026-03-26T18:30:00.000Z",
+      "fetched_at": "2026-12-28T17:32:36.353Z",
+      "right": [
+        "other"
+      ],
+      "forum": "government",
+      "jurisdiction": "in",
       "type": "law",
       "date_only": true
     },
