@@ -1,4 +1,4 @@
-// Reads data/status.json (written by the collector) and sums it up for the status strip.
+// Reads data/status.json (written by the collector) for the Sources page.
 import raw from '../../data/status.json';
 
 export interface SourceStatus {
@@ -22,15 +22,4 @@ const status = raw as StatusFile;
 
 export function getStatus(): StatusFile {
   return status;
-}
-
-/** Counts for the strip: "N sources OK · M failing". */
-export function getStatusSummary() {
-  const sources = status.sources ?? [];
-  const failing = sources.filter((s) => s.status === 'error').length;
-  return {
-    checkedAt: status.checked_at ?? null,
-    ok: sources.filter((s) => s.status === 'ok').length,
-    failing,
-  };
 }

@@ -11,7 +11,7 @@ import Provenance from '../../components/Provenance.astro';
 import { render } from 'astro:content';
 import { getIssues, relatedToIssue, lastMoved, dateText, iso, type Issue } from '../../lib/content';
 import { url } from '../../lib/site';
-import { issueImage, AI_LABEL } from '../../lib/photos';
+import { issueImage } from '../../lib/photos';
 import type { Right } from '../../lib/taxonomy';
 
 export async function getStaticPaths() {
@@ -48,7 +48,6 @@ const related = await relatedToIssue(issue);
               sizes="(min-width: 800px) 736px, 100vw"
               width="889" height="484" alt={image.alt} decoding="async"
             />
-            <figcaption class="meta">{AI_LABEL}, for illustration only</figcaption>
           </figure>
         )}
 
@@ -90,7 +89,6 @@ const related = await relatedToIssue(issue);
   .head > * + * { margin-top: var(--space-3); }
   .head .meta { color: var(--muted); }
   figure img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: var(--radius-card); }
-  figcaption { margin-top: var(--space-2); }
   .tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
   section > h2 + * { margin-top: var(--space-3); }
 </style>

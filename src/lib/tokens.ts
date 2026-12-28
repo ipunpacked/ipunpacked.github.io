@@ -9,23 +9,23 @@ export interface ColourToken {
 }
 
 export const baseColours: ColourToken[] = [
-  { name: 'paper', light: '#FAFAFF', dark: '#12122B', use: 'Page background' },
-  { name: 'surface', light: '#FFFFFF', dark: '#1E1E42', use: 'Cards, filter bar' },
-  { name: 'ink', light: '#1B1740', dark: '#F3F2FF', use: 'Main text' },
-  { name: 'muted', light: '#5B5780', dark: '#B4B2D6', use: 'Meta text' },
-  { name: 'rule', light: '#DDDAF0', dark: '#34345F', use: 'Borders, dividers' },
-  { name: 'accent', light: '#4F35D2', dark: '#7DD3FC', use: 'Links, buttons, active filters' },
+  { name: 'paper', light: '#FAFBFA', dark: '#14222B', use: 'Page background' },
+  { name: 'surface', light: '#FFFFFF', dark: '#1C2E39', use: 'Cards, filter bar' },
+  { name: 'ink', light: '#23363F', dark: '#E9F0F3', use: 'Main text' },
+  { name: 'muted', light: '#52666F', dark: '#A9BBC4', use: 'Meta text' },
+  { name: 'rule', light: '#DFE7E8', dark: '#31464F', use: 'Borders, dividers' },
+  { name: 'accent', light: '#2A6684', dark: '#F4E3A6', use: 'Links, buttons, active filters' },
   { name: 'alert', light: '#B5371A', dark: '#FF9E7D', use: 'Stale-data warning, "new" dot' },
 ];
 
 export const rightColours: ColourToken[] = [
-  { name: 'patent', light: '#1D4ED8', dark: '#8AB4FF', use: 'Patent' },
-  { name: 'trademark', light: '#7C3AED', dark: '#C4A7FF', use: 'Trade mark' },
-  { name: 'copyright', light: '#047857', dark: '#5EE0A8', use: 'Copyright' },
-  { name: 'design', light: '#BE185D', dark: '#FF94C6', use: 'Design' },
-  { name: 'gi', light: '#B45309', dark: '#FFB77A', use: 'Geographical indication' },
-  { name: 'plant', light: '#0F766E', dark: '#5FDDD0', use: 'Plant varieties' },
-  { name: 'other', light: '#5B5780', dark: '#B4B2D6', use: 'Confidential information, domain names, other' },
+  { name: 'patent', light: '#2F629A', dark: '#A5CBE6', use: 'Patent' },
+  { name: 'trademark', light: '#75601F', dark: '#F4E3A6', use: 'Trade mark' },
+  { name: 'copyright', light: '#2F6E48', dark: '#9FD3AE', use: 'Copyright' },
+  { name: 'design', light: '#22686F', dark: '#97CFD6', use: 'Design' },
+  { name: 'gi', light: '#85591F', dark: '#E6C584', use: 'Geographical indication' },
+  { name: 'plant', light: '#566A25', dark: '#C3D798', use: 'Plant varieties' },
+  { name: 'other', light: '#52666F', dark: '#A9BBC4', use: 'Confidential information, domain names, other' },
 ];
 
 // ---- Contrast checking (WCAG 2 formula) ----

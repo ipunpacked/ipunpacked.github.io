@@ -18,7 +18,7 @@ const [lead, ...next] = items;
 const isLong = (lead?.title.length ?? 0) > 130;
 ---
 <div class="lead-story">
-  <PhotoBanner photo="home" wide note="Not linked to the headline.">
+  <PhotoBanner photo="home" wide>
     <slot />
     {lead && (<>
     <h2 id="lead-heading" class="kicker" style="margin-top: var(--space-5)">Latest from India</h2>
@@ -52,7 +52,7 @@ const isLong = (lead?.title.length ?? 0) > 130;
 </div>
 
 <style>
-  .kicker { font-family: var(--font-sans); font-weight: 500; font-size: var(--text-body); line-height: var(--leading-body); width: fit-content; padding: var(--space-1) var(--space-4); border-radius: 999px; background: var(--accent); color: var(--paper); }
+  .kicker { font-family: var(--font-sans); font-weight: 500; font-size: var(--text-body); line-height: var(--leading-body); width: fit-content; padding: var(--space-1) var(--space-4); border-radius: 999px; background: var(--highlight); color: var(--on-light); }
   .headline {
     max-width: 24em;
     margin-top: var(--space-2);
@@ -80,7 +80,7 @@ const isLong = (lead?.title.length ?? 0) > 130;
     padding: 0;
     list-style: none;
   }
-  .panels li { padding: var(--space-4) var(--space-5) var(--space-5); background: var(--surface); border: 1px solid var(--rule); border-top: 5px solid var(--right); border-radius: var(--radius-card); }
+  .panels li { padding: var(--space-4) var(--space-5) var(--space-5); background: var(--surface); border: 1px solid var(--rule); border-top: 5px solid var(--right-bright); border-radius: var(--radius-card); }
   .panel-title {
     font-family: var(--font-sans);
     font-weight: 500;

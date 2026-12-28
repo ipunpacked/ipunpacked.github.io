@@ -50,8 +50,9 @@ body {
 [data-theme] { background: var(--paper); color: var(--ink); }
 
 h1, h2, h3, .h1, .h2, .h3 {
-  font-family: var(--font-serif);
-  font-weight: 400;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.012em;
   color: var(--ink);
   text-wrap: balance;
 }
@@ -64,7 +65,8 @@ h3, .h3 { font-size: var(--text-h3); line-height: var(--leading-h3); }
 
 /* Citations, case numbers and times */
 code, kbd, samp, .mono {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
   font-size: var(--text-meta);
   line-height: var(--leading-meta);
 }
@@ -142,15 +144,15 @@ a:hover { text-decoration-thickness: 2px; }
 .badge--plant     { --badge: var(--plant); }
 .badge--other     { --badge: var(--other); }
 
-/* The colour of an IP right for stripes (--right) and solid blocks (--right-solid).
+/* The colour of an IP right as text (--right), as a light block (--right-solid) and as a stripe (--right-bright).
    Usage: <article class="striped right--patent">. No specific right = grey. */
-.right--patent { --right: var(--patent); --right-solid: var(--patent-solid); }
-.right--trademark { --right: var(--trademark); --right-solid: var(--trademark-solid); }
-.right--copyright { --right: var(--copyright); --right-solid: var(--copyright-solid); }
-.right--design { --right: var(--design); --right-solid: var(--design-solid); }
-.right--gi { --right: var(--gi); --right-solid: var(--gi-solid); }
-.right--plant { --right: var(--plant); --right-solid: var(--plant-solid); }
-.right--other { --right: var(--other); --right-solid: var(--other-solid); }
+.right--patent { --right: var(--patent); --right-solid: var(--patent-solid); --right-bright: var(--patent-bright); }
+.right--trademark { --right: var(--trademark); --right-solid: var(--trademark-solid); --right-bright: var(--trademark-bright); }
+.right--copyright { --right: var(--copyright); --right-solid: var(--copyright-solid); --right-bright: var(--copyright-bright); }
+.right--design { --right: var(--design); --right-solid: var(--design-solid); --right-bright: var(--design-bright); }
+.right--gi { --right: var(--gi); --right-solid: var(--gi-solid); --right-bright: var(--gi-bright); }
+.right--plant { --right: var(--plant); --right-solid: var(--plant-solid); --right-bright: var(--plant-bright); }
+.right--other { --right: var(--other); --right-solid: var(--other-solid); --right-bright: var(--other-bright); }
 .striped { position: relative; padding-left: var(--space-4); }
 .striped::before {
   content: '';
@@ -160,15 +162,13 @@ a:hover { text-decoration-thickness: 2px; }
   bottom: var(--space-4);
   width: 5px;
   border-radius: 999px;
-  background: var(--right, var(--other));
+  background: var(--right-bright, var(--other-bright));
 }
 
-/* Thin band of the six rights' colours, under the header and above the footer */
+/* Thin band of the site's three colours, under the header and above the footer */
 .spectrum {
-  height: 5px;
-  background: linear-gradient(to right,
-    var(--patent-solid) 0 16.66%, var(--trademark-solid) 0 33.33%, var(--copyright-solid) 0 50%,
-    var(--design-solid) 0 66.66%, var(--gi-solid) 0 83.33%, var(--plant-solid) 0);
+  height: 3px;
+  background: linear-gradient(to right, var(--trademark-bright), var(--copyright-bright), var(--patent-bright));
 }
 
 /* Button: plain bordered button for secondary actions like "Clear filters".

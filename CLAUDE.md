@@ -35,24 +35,21 @@ Owner: an Indian lawyer and a beginner coder. Explain what you change in plain w
 /tests/                      node:test unit tests for scripts
 
 ## Design tokens
-Look: "Spectrum" (bright page, violet header, one colour per IP right), chosen by the owner on 28 Dec 2026; layout unchanged.
+Look: "Pastel" (soft, muted light yellow, light green and light blue with dark text), chosen by the owner on 28 Dec 2026; layout unchanged.
 Rounded shapes adapted from the owner's "Tandem" template by 8B; no template code, text, photos or fonts used.
 Colours (light / dark):
-  --paper #FAFAFF / #12122B   --surface #FFFFFF / #1E1E42
-  --ink #1B1740 / #F3F2FF     --muted #5B5780 / #B4B2D6
-  --rule #DDDAF0 / #34345F    --accent #4F35D2 / #7DD3FC
-  Header, picture banners and footer (data-theme="brand", both themes): #2A1E6B with yellow #FFC83D
+  --paper #FAFBFA / #14222B   --surface #FFFFFF / #1C2E39
+  --ink #23363F / #E9F0F3     --muted #52666F / #A9BBC4
+  --rule #DFE7E8 / #31464F    --accent #2A6684 / #F4E3A6
   --alert #B5371A / #FF9E7D
-  Rights: --patent #1D4ED8/#8AB4FF  --trademark #7C3AED/#C4A7FF
-          --copyright #047857/#5EE0A8  --design #BE185D/#FF94C6
-          --gi #B45309/#FFB77A  --plant #0F766E/#5FDDD0  --other #5B5780/#B4B2D6
-  Each right's colour shows as its coloured word, a stripe beside headlines (first right listed; grey if none), its home page tile and its page banner.
-Images: a picture behind the title of Home, each section page and each /rights/ page (PhotoBanner.astro), always on violet (a right's own page: that right's colour); one per Tracking issue.
-  Home and Judgments use real court photographs (free licence, caption and credit always shown). The rest are AI-generated and always
-  labelled "AI-generated image": general scenes only, never a real court, person or brand, and no readable text. Details in src/lib/photos.ts,
+  --wash-yellow #FBF6E2 / #24301F (header)   --wash-blue #E7F0F5 / #1B3442 (picture banners)   --wash-green #EAF3EC / #1D3329 (footer)
+  Rights are shades of the same three colours: patent blue, design aqua; trade mark yellow, GI deeper yellow; copyright green, plant varieties lime; grey if none.
+  Each has a word colour (--patent), a light block with dark text (--patent-solid: home tile, page banner) and a stripe (--patent-bright). Values in tokens.css.
+Images: a picture behind the title of Home, each section page and each /rights/ page (PhotoBanner.astro), always on light blue (a right's own page: that right's colour); one per Tracking issue.
+  No captions beside pictures (owner's decision, 28 Dec 2026). Home and Judgments use real court photographs whose licences require credit:
+  keep it on the About page, linked in the footer. The rest are AI-generated, said so on About: general scenes only, never a real court, person or brand, and no readable text. Details in src/lib/photos.ts,
   files in public/photos (webp). Never put a picture beside an individual judgment or headline (owner's decision, 26 Dec 2026).
-Fonts: Libre Caslon Text 400 (headings), Figtree 400/500 (body/UI),
-       IBM Plex Mono 400 (citations, case numbers). Self-hosted, font-display: swap.
+Font: Figtree only (owner asked for clean, clear type, 28 Dec 2026): headings 600, UI 500, body 400, wordmark 700. Self-hosted, font-display: swap.
 Type scale: H1 34/44, H2 24/34, H3 18/28, body 16/26, lead 18/28, meta 14/20, badge 13/20 (sentence case).
 Spacing: 4px base; steps 4 8 12 16 24 32 48 64. Container 1200px. 12-col grid; 8+4 on desktop.
 Breakpoints: 640, 1024, 1280. Cards: 1px --rule border, 16px radius (14px on buttons), no shadows.
@@ -98,7 +95,7 @@ Light is the default for everyone; a toggle switches to dark, stored in localSto
 ## Do
 - Plan first for anything touching more than 2 files; show the plan and wait.
 - Keep changes small and explain each one for a non-programmer.
-- Show the "last checked" time on every page and warn when data is older than 2 hours.
+- Show "last checked" times on the Sources page only; no status line on other pages (owner's decision, 28 Dec 2026).
 
 ## Don't
 - Don't copy code, text, images or the look of pry.bebhuvan.com or any other site.

@@ -35,15 +35,6 @@ export function formatDateIST(iso: string | null | undefined): string {
   return dateFormat.format(d);
 }
 
-/** How long data can go unchecked before we warn readers (2 hours, from CLAUDE.md). */
-export const STALE_AFTER_MS = 2 * 60 * 60 * 1000;
-
-/** True if `iso` is missing or more than 2 hours before `now`. */
-export function isStale(iso: string | null | undefined, now: number = Date.now()): boolean {
-  const t = iso ? new Date(iso).getTime() : NaN;
-  return Number.isNaN(t) || now - t > STALE_AFTER_MS;
-}
-
 /** How recent an item must be to get the "new" dot (2 hours). */
 export const NEW_WITHIN_MS = 2 * 60 * 60 * 1000;
 

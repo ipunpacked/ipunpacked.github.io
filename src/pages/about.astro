@@ -38,8 +38,8 @@ const mail = `mailto:${CORRECTIONS_EMAIL}`;
     <h2 id="contact">Corrections, suggestions and tips</h2>
     <p>Write to <a href={mail}>{CORRECTIONS_EMAIL}</a>.</p>
 
-    <h2 id="photos">Images</h2>
-    <p>Most of the pictures on this site are <strong>AI-generated</strong> and labelled that way. They are there for illustration only: they show general scenes, not a real court, person, product or case. Individual judgments and headlines never carry a picture.</p>
+    <h2 id="photos">Picture credits</h2>
+    <p>Most of the pictures on this site are <strong>AI-generated</strong>. They are there for illustration only: they show general scenes, not a real court, person, product or case. Individual judgments and headlines never carry a picture.</p>
     <p>Two are real photographs from Wikimedia Commons, not linked to any case or headline. We resized and cropped them and fade them into the page background; our copies are available under the same licences.</p>
     <ul>
       {Object.values(photos).filter((p) => !p.ai).map((p) => (

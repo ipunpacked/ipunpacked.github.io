@@ -35,6 +35,7 @@ export const mainNav: NavLink[] = [
 export const footerNav: NavLink[] = [
   { label: 'Sources', path: 'sources/' },
   { label: 'About', path: 'about/' },
+  { label: 'Picture credits', path: 'about/#photos' },
   { label: 'Disclaimer', path: 'disclaimer/' },
   { label: 'RSS feeds', path: 'feeds/' },
 ];

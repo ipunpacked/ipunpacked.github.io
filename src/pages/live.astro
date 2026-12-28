@@ -16,7 +16,7 @@ const { items, recent, quiet } = getLiveItems();
     items={items}
     windowText={quiet ? 'in the latest headlines' : 'in the last 72 hours'}
     emptyTitle="Nothing in the last 30 days"
-    emptyMessage="No new items have been collected recently. The status line above shows when sources were last checked."
+    emptyMessage="No new items have been collected recently. The Sources page shows when each source was last checked."
     indexForSearch
   >
     {quiet && items.length > 0 && (

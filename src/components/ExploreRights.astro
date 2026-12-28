@@ -7,7 +7,6 @@ import { url } from '../lib/site';
 <section class="explore" aria-labelledby="explore-heading">
   <div class="head">
     <h2 id="explore-heading">Explore by right</h2>
-    <p class="meta">AI-generated images</p>
   </div>
   <ul role="list">
     {EXPLORE.map((e) => (
@@ -38,7 +37,7 @@ import { url } from '../lib/site';
     overflow: hidden;
     border-radius: var(--radius-card);
     background: var(--right-solid);
-    color: #fff;
+    color: var(--on-light);
     font-weight: 500;
     text-decoration: none;
   }

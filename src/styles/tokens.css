@@ -1,88 +1,90 @@
 /*
-  Design tokens for IP Unpacked ("Spectrum" look): the single place where colours, fonts and spacing are defined.
+  Design tokens for IP Unpacked ("Pastel" look): the single place where colours, fonts and spacing are defined.
   Every other style uses these names (e.g. var(--accent)), so changing a value here changes the whole site.
   If you change one here, change it in CLAUDE.md too (and in src/lib/tokens.ts, which only feeds /styleguide/).
 
   How the themes work:
   - Light is what everyone sees first. Dark applies when the reader picks it on our toggle (data-theme="dark" on <html>).
-  - "brand" is the violet used by the header, picture banners and footer, in both themes.
-  - data-theme can be put on any element to force a theme inside it.
+  - Three washes carry the look: yellow (header), blue (picture banners), green (footer). Dark mode uses deep versions of them.
+  - data-theme can be put on any element to force a theme inside it (used on /styleguide/).
 */
 
 :root,
 [data-theme="light"] {
   color-scheme: light;
-  --paper: #FAFAFF;  /* page background */
+  --paper: #FAFBFA;  /* page background */
   --surface: #FFFFFF;  /* cards, panels, filter bar */
-  --ink: #1B1740;  /* main text */
-  --muted: #5B5780;  /* meta text */
-  --rule: #DDDAF0;  /* borders, dividers */
-  --accent: #4F35D2;  /* violet: links, buttons, active filters */
+  --ink: #23363F;  /* main text */
+  --muted: #52666F;  /* meta text */
+  --rule: #DFE7E8;  /* borders, dividers */
+  --accent: #2A6684;  /* deep blue: links, buttons, active filters */
   --alert: #B5371A;  /* stale-data warning, "new" dot */
-  --patent: #1D4ED8;
-  --trademark: #7C3AED;
-  --copyright: #047857;
-  --design: #BE185D;
-  --gi: #B45309;
-  --plant: #0F766E;
-  --other: #5B5780;
+  --wash-yellow: #FBF6E2;
+  --wash-green: #EAF3EC;
+  --wash-blue: #E7F0F5;
+  /* Rights as words: dark shades of blue, yellow and green */
+  --patent: #2F629A;
+  --trademark: #75601F;
+  --copyright: #2F6E48;
+  --design: #22686F;
+  --gi: #85591F;
+  --plant: #566A25;
+  --other: #52666F;
+  --own-mix: 100%;  /* how much of a right's light colour its page banner shows */
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --paper: #12122B;
-  --surface: #1E1E42;
-  --ink: #F3F2FF;
-  --muted: #B4B2D6;
-  --rule: #34345F;
-  --accent: #7DD3FC;  /* sky blue */
+  --paper: #14222B;
+  --surface: #1C2E39;
+  --ink: #E9F0F3;
+  --muted: #A9BBC4;
+  --rule: #31464F;
+  --accent: #F4E3A6;  /* light yellow */
   --alert: #FF9E7D;
-}
-
-[data-theme="brand"] {
-  color-scheme: dark;
-  --paper: #2A1E6B;
-  --surface: #382A85;
-  --ink: #FFFFFF;
-  --muted: #D3CDF7;
-  --rule: #4F41A3;
-  --accent: #FFC83D;  /* yellow */
-  --alert: #FFB199;
-}
-
-/* Rights as text on a dark or violet background */
-[data-theme="dark"],
-[data-theme="brand"] {
-  --patent: #8AB4FF;
-  --trademark: #C4A7FF;
-  --copyright: #5EE0A8;
-  --design: #FF94C6;
-  --gi: #FFB77A;
-  --plant: #5FDDD0;
-  --other: #B4B2D6;
+  --wash-yellow: #24301F;
+  --wash-green: #1D3329;
+  --wash-blue: #1B3442;
+  --patent: #A5CBE6;
+  --trademark: #F4E3A6;
+  --copyright: #9FD3AE;
+  --design: #97CFD6;
+  --gi: #E6C584;
+  --plant: #C3D798;
+  --other: #A9BBC4;
+  --own-mix: 14%;
 }
 
 /* Rebuilt for every theme, so the focus outline always uses that theme's own accent. */
 :root,
 [data-theme] { --focus-ring: 2px solid var(--accent); }
 
-/* Rights as solid blocks with white text on them: the same in every theme */
+/* The same in every theme */
 :root {
-  --patent-solid: #1D4ED8;
-  --trademark-solid: #7C3AED;
-  --copyright-solid: #047857;
-  --design-solid: #BE185D;
-  --gi-solid: #B45309;
-  --plant-solid: #0F766E;
-  --other-solid: #5B5780;
+  /* Rights as light blocks, always with dark text (--on-light) */
+  --on-light: #23363F;
+  --patent-solid: #D5E5F1;
+  --trademark-solid: #F6ECC6;
+  --copyright-solid: #D8EADC;
+  --design-solid: #D3E8EA;
+  --gi-solid: #F3E2BC;
+  --plant-solid: #E4EDCD;
+  --other-solid: #E5EAEC;
+  /* Rights as stripes: a little stronger, so a thin line still shows */
+  --patent-bright: #92BCD9;
+  --trademark-bright: #E5CD7C;
+  --copyright-bright: #94C6A3;
+  --design-bright: #88BFC6;
+  --gi-bright: #DBB56F;
+  --plant-bright: #B7CC87;
+  --other-bright: #BAC6CB;
+  --highlight: #F4E3A6;  /* the "Latest from India" label */
 }
 
 /* Everything below is the same in both themes. */
 :root {
   /* Fonts (self-hosted in /public/fonts; the fallbacks are used while they load) */
-  --font-serif: "Libre Caslon Text", Georgia, "Times New Roman", serif;
   --font-sans: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, "Courier New", monospace;
 
   /* Type scale: size / line height */
   --text-h1: 2.125rem;    --leading-h1: 2.75rem;    /* 34 / 44 */

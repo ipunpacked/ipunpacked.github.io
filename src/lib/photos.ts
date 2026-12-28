@@ -1,17 +1,15 @@
 // The site's pictures: what each one shows, and where it came from.
-// Two kinds, always told apart on the page:
+// Two kinds, told apart on the About page (no captions beside the pictures: owner's decision, 28 Dec 2026):
 // - real photographs from Wikimedia Commons, credited to the photographer (licences read on 26 Dec 2026);
-// - AI-generated images (made with Gamma, 26 Dec 2026), always labelled as such. They show general scenes only,
+// - AI-generated images (made with Gamma, 26 Dec 2026), said so on the About page. They show general scenes only,
 //   never a real court, person or brand.
-// The banner captions and the list on the About page both read from here, so they always match.
+// The credits on the About page read from here.
 // Files live in public/photos as <id>-large.webp and <id>-small.webp (and, for the home page's speeds, <id>-thumb.webp).
 
 interface Licence { name: string; url: string }
 
 const BY_SA_4: Licence = { name: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' };
 const BY_SA_3: Licence = { name: 'CC BY-SA 3.0', url: 'https://creativecommons.org/licenses/by-sa/3.0/' };
-
-export const AI_LABEL = 'AI-generated image';
 
 interface Picture {
   section: string;   // where it appears
