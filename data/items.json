@@ -1,6 +1,35 @@
 {
-  "generated_at": "2026-12-28T09:59:36.856Z",
+  "generated_at": "2026-12-28T11:50:09.671Z",
   "items": [
+    {
+      "id": "4093cf0bb99001a4",
+      "title": "Public Consultation on the Regulatory Regime of Patent Agency Services",
+      "url": "https://www.ipd.gov.hk/en/home/whats-new/index_id_882.html",
+      "source_id": "hk-news",
+      "published_at": "2026-12-28T11:50:09.671Z",
+      "fetched_at": "2026-12-28T11:50:09.671Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "consultation",
+      "date_only": true
+    },
+    {
+      "id": "1fa450ab97373ecc",
+      "title": "Mere Resemblance to Real Criminal Case Cannot Justify Ban on Fictional Web Series; Kerala High Court Lifts Stay on JioHotstar’s ‘Anali’",
+      "url": "https://thebarbulletin.com/kerala-hc-lifts-stay-anali-web-series-artistic-freedom",
+      "source_id": "bar-bulletin",
+      "published_at": "2026-12-28T11:05:32.000Z",
+      "fetched_at": "2026-12-28T11:50:09.671Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
     {
       "id": "f82396bc6f185c86",
       "title": "Can drug formulations containing active pharmaceutical ingredients qualify for patent term extensions? Australia HC answers",

@@ -813,10 +813,16 @@
           "kind": "report",
           "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-14-december-20.html",
           "name": "SpicyIP"
+        },
+        {
+          "kind": "report",
+          "url": "https://thebarbulletin.com/kerala-hc-lifts-stay-anali-web-series-artistic-freedom/",
+          "name": "The Bar Bulletin"
         }
       ],
       "found_by": [
-        "spicyip"
+        "spicyip",
+        "bar-bulletin"
       ],
       "found_at": "2026-12-26T07:48:46.753Z"
     },
