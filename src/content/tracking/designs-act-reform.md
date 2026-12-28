@@ -14,11 +14,25 @@ entries:
   - date: 2026-03-09
     text: "The Calcutta High Court holds that GUIs are not excluded as such from registration, Verdictum reports: NEC Corporation v. Controller of Patents and Designs."
     url: "https://www.verdictum.in/court-updates/high-courts/calcutta-high-court/nec-corporation-v-the-controller-of-patents-and-designs-2026chc-0869-graphic-user-interface-gui-designs-act-1609805"
+  - date: 2026-12-28
+    text: "The Designs (Amendment) Bill, 2026 is introduced in the Rajya Sabha."
+    url: "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/design-e1228202654041PM.pdf?source=legislation"
 added_on: 2026-12-26
 ai_assisted: true
-reviewed_on: 2026-12-26
+reviewed_on: 2026-12-28
 ---
-**The proposal.** A concept note dated 23 January 2026 from the department in charge (DPIIT) would change the Designs Act, 2000. As described by SCC Online and LexOrbis, it proposes to:
+**The Bill.** The Designs (Amendment) Bill, 2026 was introduced in the Rajya Sabha on 28 December 2026. Its official text would:
+
+- cover digital and virtual designs, including GUIs, icons and animated designs;
+- give a 12-month grace period from the first disclosure of a design;
+- allow publication to be deferred for up to 12 months;
+- allow up to 100 designs of the same class in one application;
+- set the term at 5+5+5 years, 15 at most;
+- let courts award damages of ₹5 lakh to ₹50 lakh for a first infringement, and ₹50 lakh to ₹1 crore for later ones;
+- give registrable but unregistered designs copyright for 15 years from first industrial application;
+- enable India to join the Geneva Act of the Hague Agreement and the Riyadh Design Law Treaty later.
+
+**The earlier proposal.** A concept note dated 23 January 2026 from the department in charge (DPIIT) proposed changes to the Designs Act, 2000. As described by SCC Online and LexOrbis, it proposed to:
 
 - redefine "design" and "article" to cover virtual designs such as graphical user interfaces (GUIs), icons and animations;
 - replace the 6-month, exhibition-only grace period with a full 12 months;
@@ -30,4 +44,4 @@ reviewed_on: 2026-12-26
 
 **The courts moved first.** On 9 March 2026 the Calcutta High Court held in *NEC Corporation* that GUIs are not excluded as such from the present Act, and sent several refused applications back to the Controller. Ravi Krishan Kapur J. also said the definitions need clarifying, by Parliament or by the Controller. So part of the reform may already be available, case by case.
 
-**Where it stands.** Comments closed in February 2026. We found no draft Bill as of 26 December 2026.
+**Where it stands.** The Bill is pending in Parliament, as of 28 December 2026. If enacted, it would come into force on dates the Central Government notifies.

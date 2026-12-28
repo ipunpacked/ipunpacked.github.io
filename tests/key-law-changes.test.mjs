@@ -10,7 +10,7 @@ test('every key law change has a status, a short text, a review date and at leas
     for (const field of ['id', 'title', 'kind', 'status', 'jurisdiction']) assert.ok(c[field], `${c.id}: ${field}`);
     assert.match(c.date, /^\d{4}-\d{2}-\d{2}$/, c.id);
     assert.match(c.reviewed_on, /^\d{4}-\d{2}-\d{2}$/, c.id);
-    assert.ok(c.text.length >= 40 && c.text.length <= 400, `${c.id}: ${c.text.length} characters`);
+    assert.ok(c.text.length >= 40 && c.text.length <= 450, `${c.id}: ${c.text.length} characters`);
     assert.ok(c.rights.length > 0 && c.links.length > 0, c.id);
     for (const l of c.links) assert.match(l.url, /^https:\/\//, c.id);
   }

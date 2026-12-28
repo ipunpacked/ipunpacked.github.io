@@ -2,6 +2,63 @@
   "note": "Key law changes, India first, newest first. Drafted from the linked sources, approved by the owner before publishing. \"date\" is only used for ordering.",
   "changes": [
     {
+      "id": "trade-marks-amendment-bill-2026",
+      "title": "Trade Marks (Amendment) Bill, 2026",
+      "kind": "Proposed",
+      "status": "Introduced in the Rajya Sabha on 28 December 2026; pending",
+      "date": "2026-12-28",
+      "jurisdiction": "in",
+      "rights": [
+        "trademark"
+      ],
+      "text": "Would expressly cover sound and smell marks, and cut the time to oppose from four months to two, extendable by one. Marks registered as \"proposed to be used\" would need proof of use within four years, extendable by one. Courts could award damages of ₹5 lakh to ₹50 lakh for a first infringement, with higher bands for repeat infringement and public health goods (up to ₹5 crore).",
+      "links": [
+        {
+          "label": "Official text of the Bill, Parliament of India",
+          "url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/trade-e1228202654639PM.pdf?source=legislation"
+        }
+      ],
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "id": "designs-amendment-bill-2026",
+      "title": "Designs (Amendment) Bill, 2026",
+      "kind": "Proposed",
+      "status": "Introduced in the Rajya Sabha on 28 December 2026; pending",
+      "date": "2026-12-28",
+      "jurisdiction": "in",
+      "rights": [
+        "design"
+      ],
+      "text": "Would protect digital and virtual designs, including graphical user interfaces, icons and animated designs. It provides a 12-month grace period, publication deferred for up to 12 months, up to 100 designs of the same class in one application, and a 5+5+5 year term. Damages would be ₹5 lakh to ₹50 lakh for a first infringement and ₹50 lakh to ₹1 crore for later ones.",
+      "links": [
+        {
+          "label": "Official text of the Bill, Parliament of India",
+          "url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/design-e1228202654041PM.pdf?source=legislation"
+        }
+      ],
+      "reviewed_on": "2026-12-28"
+    },
+    {
+      "id": "gi-amendment-bill-2026",
+      "title": "Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026",
+      "kind": "Proposed",
+      "status": "Introduced in the Rajya Sabha on 28 December 2026; pending",
+      "date": "2026-12-28",
+      "jurisdiction": "in",
+      "rights": [
+        "gi"
+      ],
+      "text": "Would let producers use and enforce a GI without registering as authorised users, and end renewal of GI registrations. It would protect all GIs against imitation and use with words like \"kind\", \"type\" or \"style\". It would also create a framework for recognising foreign GIs and for India joining the Geneva Act of the Lisbon Agreement.",
+      "links": [
+        {
+          "label": "Official text of the Bill, Parliament of India",
+          "url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/GI-e1228202653741PM.pdf?source=legislation"
+        }
+      ],
+      "reviewed_on": "2026-12-28"
+    },
+    {
       "id": "plant-varieties-rule-30",
       "title": "Plant varieties: draft change to Rule 30",
       "kind": "Draft",
@@ -108,7 +165,7 @@
       "id": "designs-act-concept-note",
       "title": "Designs Act: reform proposal",
       "kind": "Proposed",
-      "status": "Proposal; the comment period ended in February 2026",
+      "status": "Followed by the Designs (Amendment) Bill, 2026, introduced on 28 December 2026",
       "date": "2026-01-23",
       "jurisdiction": "in",
       "rights": [
@@ -125,7 +182,7 @@
           "url": "https://www.inta.org/wp-content/uploads/public-files/advocacy/testimony-submissions/INTA-Comments-Design-Law-Revisions-India_February-2026-1.pdf"
         }
       ],
-      "reviewed_on": "2026-12-26"
+      "reviewed_on": "2026-12-28"
     },
     {
       "id": "patents-amendment-rules-2025",

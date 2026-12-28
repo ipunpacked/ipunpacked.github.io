@@ -1085,6 +1085,63 @@
       "note": "Checked 26 Dec 2026: public feed that reports government notifications; headline and link only. robots.txt allows it."
     },
     {
+      "id": "parliament-bills",
+      "name": "Parliament of India: government Bills (IP-related)",
+      "homepage": "https://sansad.in/rs/legislation/bills",
+      "url": "https://sansad.in/api_rs/legislation/getBills?page=1&size=100&locale=en&sortOn=billIntroducedDate&sortBy=desc&billType=Government",
+      "method": "parliament-bills",
+      "type": "law",
+      "right": [
+        "other"
+      ],
+      "detect_right": true,
+      "only_ip": true,
+      "include": "jan vishwas|tribunals reforms|commercial courts|biological diversity|cinematograph|digital personal data|information technology \\(|information technology rules|drugs and cosmetics|competition \\(",
+      "exclude": "maritime|institutes? of information technology",
+      "forum": "government",
+      "jurisdiction": "in",
+      "verify": true,
+      "note": "Checked 28 Dec 2026: the public list behind Parliament’s own Bills page, with the official text of each Bill. The site has no robots.txt."
+    },
+    {
+      "id": "bar-and-bench-all",
+      "name": "Bar and Bench: all news (IP headlines only)",
+      "homepage": "https://www.barandbench.com/",
+      "url": "https://www.barandbench.com/feed",
+      "method": "rss",
+      "type": "commentary",
+      "right": [
+        "other"
+      ],
+      "detect_right": true,
+      "only_ip": true,
+      "exclude": "webinar|conference|\\bmoot\\b|internship|call for papers|vacanc|\\bquiz\\b",
+      "require_date": true,
+      "forum": "media",
+      "jurisdiction": "in",
+      "verify": true,
+      "note": "Checked 28 Dec 2026: its public all-news feed, added because news of new Bills is not always on its IP page; headline and link only. robots.txt allows it."
+    },
+    {
+      "id": "lawchakra",
+      "name": "LawChakra (IP headlines only)",
+      "homepage": "https://lawchakra.in/",
+      "url": "https://lawchakra.in/feed/",
+      "method": "rss",
+      "type": "commentary",
+      "right": [
+        "other"
+      ],
+      "detect_right": true,
+      "only_ip": true,
+      "exclude": "webinar|conference|\\bmoot\\b|internship|call for papers|vacanc|\\bquiz\\b",
+      "require_date": true,
+      "forum": "media",
+      "jurisdiction": "in",
+      "verify": true,
+      "note": "Checked 28 Dec 2026: its public feed; headline and link only. robots.txt allows it."
+    },
+    {
       "id": "prs-bills",
       "name": "PRS India: bills in Parliament (IP-related)",
       "homepage": "https://prsindia.org/billtrack",

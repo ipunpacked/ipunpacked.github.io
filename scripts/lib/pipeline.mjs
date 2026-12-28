@@ -7,6 +7,7 @@ import { checkRobots } from './robots.mjs';
 import { parseFeed } from './rss.mjs';
 import { parsePage } from './page.mjs';
 import { parseFederalRegister } from './federal-register.mjs';
+import { parseParliamentBills, dropRepeatedBills } from './parliament.mjs';
 import { normaliseEntry } from './normalise.mjs';
 import { pickFirstSeen } from './first-seen.mjs';
 import { dedupe } from './dedupe.mjs';
@@ -24,6 +25,7 @@ const READERS = {
   rss: (text) => parseFeed(text),
   page: (text, source) => parsePage(text, source.page, source.url),
   'federal-register': (text) => parseFederalRegister(text),
+  'parliament-bills': (text, source, now) => parseParliamentBills(text, now),
 };
 
 /** Collects one source. Always resolves (never throws): { items, error, skipped }. */
@@ -43,7 +45,7 @@ async function collectSource(source, getText, fetchedAt, seenIds, finderResult) 
     const text = await getText(source.url);
     // A feed is read as RSS/Atom; a listing page with the CSS selectors from sources.json.
     // Both give the same simple entries: { title, link, published }.
-    const entries = await READERS[source.method](text, source);
+    const entries = await READERS[source.method](text, source, Date.parse(fetchedAt));
     if (source.first_seen) {
       const { fresh, seen } = pickFirstSeen(entries, seenIds, source.url);
       const items = fresh.map((e) => normaliseEntry({ ...e, published: null }, source, fetchedAt)).filter(Boolean);
@@ -86,7 +88,7 @@ export async function runCollection({ sources, existingItems = [], getText, now 
   const oldIds = new Set(oldItems.map((i) => i.id));
   const freshItems = results.flatMap((r) => r.items);
 
-  const items = dedupe([...oldItems, ...freshItems])
+  const items = dropRepeatedBills(dedupe([...oldItems, ...freshItems]))
     .filter((i) => new Date(i.published_at).getTime() >= now - keepDays(i) * DAY)
     .sort((a, b) => b.published_at.localeCompare(a.published_at));
 
