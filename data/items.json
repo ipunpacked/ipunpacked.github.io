@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:27:00.441Z",
+  "generated_at": "2026-12-28T18:50:36.861Z",
   "items": [
     {
       "id": "9125c50b2d15ac81",
@@ -4462,21 +4462,6 @@
       "jurisdiction": "uk",
       "type": "consultation",
       "updated": true
-    },
-    {
-      "id": "5f177d203188b471",
-      "title": "Required Use by Foreign Applicants and Patent Owners of a Patent Practitioner",
-      "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23917/required-use-by-foreign-applicants-and-patent-owners-of-a-patent-practitioner",
-      "source_id": "us-fr-rules",
-      "published_at": "2025-12-28T18:30:00.000Z",
-      "fetched_at": "2026-12-26T08:59:25.391Z",
-      "right": [
-        "patent"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "us",
-      "type": "consultation",
-      "date_only": true
     }
   ]
 }
