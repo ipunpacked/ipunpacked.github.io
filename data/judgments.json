@@ -1,8 +1,8 @@
 {
   "judgments": [
     {
-      "id": "39f57e9e437ecd93",
-      "parties": "Virendra Kumar Kothari v. Abhishek Jain",
+      "id": "1d076db11b4c1566",
+      "parties": "M/s Deep Chand Arya Industries v. M/s Kranti Soap Pvt. Ltd. & Ors.",
       "court": "Delhi High Court",
       "forum": "hc-delhi",
       "decided_on": null,
@@ -15,14 +15,14 @@
       "links": [
         {
           "kind": "report",
-          "url": "https://thebarbulletin.com/delhi-hc-refuses-interim-injunction-kothari-trademark-dispute/",
+          "url": "https://thebarbulletin.com/delhi-hc-sets-aside-stay-kranti-trademark-infringement-suit/",
           "name": "The Bar Bulletin"
         }
       ],
       "found_by": [
         "bar-bulletin"
       ],
-      "found_at": "2026-12-28T05:59:54.950Z"
+      "found_at": "2026-12-28T07:25:06.848Z"
     },
     {
       "id": "54e19f84dd0399f2",
@@ -73,6 +73,62 @@
         "bar-bulletin"
       ],
       "found_at": "2026-12-26T07:48:46.753Z"
+    },
+    {
+      "id": "d9245abeba555545",
+      "parties": "Gopaljee Foods v. Subhash Chand & Ors",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-22",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "other"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/106378985/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
+    },
+    {
+      "id": "d9bb3c2574619684",
+      "parties": "Musa Ali Eltaybe Ali v. Mei Industrial Corporation",
+      "court": "Bombay High Court",
+      "forum": "hc-bombay",
+      "decided_on": "2026-12-22",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "other"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/27891344/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
     },
     {
       "id": "bfae1e74bc502f6d",
@@ -149,6 +205,155 @@
         "bar-bulletin"
       ],
       "found_at": "2026-12-26T07:48:46.753Z"
+    },
+    {
+      "id": "03bf65d0c05f8f97",
+      "parties": "Ttk Prestige Ltd v. Topline Home Appliances & Anr",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-21",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark",
+        "design"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/86993542/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
+    },
+    {
+      "id": "7383407bbaa83fc2",
+      "parties": "Ms Cmyk Printech Limited v. Ms Ideal Multi Media Network Private Ltd.",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-21",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark",
+        "copyright"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/187690292/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
+    },
+    {
+      "id": "917a08d151c5dded",
+      "parties": "Mr Vikas Nagpal v. The Registrar Of Trademarks & Anr",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-21",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/151240055/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
+    },
+    {
+      "id": "9c702ae2df268b48",
+      "parties": "Smithkline Beecham Limited v. Anantaa Gsk Innovations Private",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-21",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "other"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/190223013/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
+    },
+    {
+      "id": "39f57e9e437ecd93",
+      "parties": "Virendra Kumar Kothari v. Abhishek Jain",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-21",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark",
+        "copyright"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/4583006/"
+        },
+        {
+          "kind": "report",
+          "url": "https://thebarbulletin.com/delhi-hc-refuses-interim-injunction-kothari-trademark-dispute/",
+          "name": "The Bar Bulletin"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "bar-bulletin",
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T05:59:54.950Z"
     },
     {
       "id": "23366699f35f7775",
@@ -267,6 +472,34 @@
       "found_at": "2026-12-26T07:48:46.753Z"
     },
     {
+      "id": "f24d4d49f5456796",
+      "parties": "Phonographic Performance Ltd v. Impresario Entertainment and Ors.",
+      "court": "Bombay High Court",
+      "forum": "hc-bombay",
+      "decided_on": "2026-12-18",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "copyright"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/175603416/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
+    },
+    {
       "id": "b35be6311864b996",
       "parties": "M/s Premium Seeds Pvt Ltd v. Registrar,Protection of Plant Varieties Farmers Rights Authority & Anr.",
       "court": "Delhi High Court",
@@ -383,6 +616,62 @@
       "found_at": "2026-12-26T07:48:46.753Z"
     },
     {
+      "id": "40ae3aacf071bff3",
+      "parties": "Inbrew Beverages Private Limited v. Mount Distilleries Limited",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-17",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/157349456/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
+    },
+    {
+      "id": "7a17ff6284e0419c",
+      "parties": "Bentley Systems Inc. And Anr v. Mr. Rahul Jagdale And Anr",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-17",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "other"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/97607357/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
+    },
+    {
       "id": "43b0410813770a26",
       "parties": "Troikaa Pharmaceuticals Ltd v. Protech Telelinks Pvt Ltd",
       "court": "Delhi High Court",
@@ -451,6 +740,34 @@
         "hc-dataset"
       ],
       "found_at": "2026-12-26T08:05:30.178Z"
+    },
+    {
+      "id": "6752ea52c2d754ff",
+      "parties": "Nexon Paints Private Limited v. Naga Sai Industries",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-16",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/111960678/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
     },
     {
       "id": "da92d22eda48caf0",
@@ -530,6 +847,34 @@
         "spicyip"
       ],
       "found_at": "2026-12-26T07:48:46.753Z"
+    },
+    {
+      "id": "c9056a8d25346997",
+      "parties": "G.D. Foods Mfg. (India) Pvt. Ltd v. Meta Platforms, Inc. And Anr",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": "2026-12-15",
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "other"
+      ],
+      "links": [
+        {
+          "kind": "indiankanoon",
+          "url": "https://indiankanoon.org/doc/167937147/"
+        },
+        {
+          "kind": "report",
+          "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
+          "name": "SpicyIP"
+        }
+      ],
+      "found_by": [
+        "spicyip"
+      ],
+      "found_at": "2026-12-28T07:25:06.848Z"
     },
     {
       "id": "09ef5a91dc012041",
