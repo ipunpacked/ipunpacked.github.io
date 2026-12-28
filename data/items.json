@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-28T14:57:26.852Z",
+  "generated_at": "2026-12-28T17:21:56.663Z",
   "items": [
+    {
+      "id": "47815f9524949af8",
+      "title": "IP Yatra Panel Discussion : RESCHEDULED",
+      "url": "https://ipindia.gov.in/dynamic/news-details/180",
+      "source_id": "ipindia-news",
+      "published_at": "2026-12-28T17:21:56.663Z",
+      "fetched_at": "2026-12-28T17:21:56.663Z",
+      "right": [
+        "other"
+      ],
+      "forum": "ip-office",
+      "jurisdiction": "in",
+      "type": "notice",
+      "date_only": true
+    },
     {
       "id": "5f9f5382b7c78e53",
       "title": "Supreme Court Seeks Teva’s Response to Challenge Over ANDA Patent Infringement Standard",
