@@ -1,6 +1,55 @@
 {
   "judgments": [
     {
+      "id": "39f57e9e437ecd93",
+      "parties": "Virendra Kumar Kothari v. Abhishek Jain",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": null,
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark"
+      ],
+      "links": [
+        {
+          "kind": "report",
+          "url": "https://thebarbulletin.com/delhi-hc-refuses-interim-injunction-kothari-trademark-dispute/",
+          "name": "The Bar Bulletin"
+        }
+      ],
+      "found_by": [
+        "bar-bulletin"
+      ],
+      "found_at": "2026-12-28T05:59:54.950Z"
+    },
+    {
+      "id": "54e19f84dd0399f2",
+      "parties": "Manash Lifestyle Private Limited v. Square Venture",
+      "court": "Bombay High Court",
+      "forum": "hc-bombay",
+      "decided_on": null,
+      "reported_on": "2026-12-28",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "trademark",
+        "copyright"
+      ],
+      "links": [
+        {
+          "kind": "report",
+          "url": "https://thebarbulletin.com/bombay-hc-purplle-trademark-protection-counterfeit-beauty-products-72-hours/",
+          "name": "The Bar Bulletin"
+        }
+      ],
+      "found_by": [
+        "bar-bulletin"
+      ],
+      "found_at": "2026-12-28T05:59:54.950Z"
+    },
+    {
       "id": "bfa88a6465adf24b",
       "parties": "Tata Motors Passengers Vehicle Limited v. Ennoconn India Corporation Private Limited",
       "court": "Madras High Court",
