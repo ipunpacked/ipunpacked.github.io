@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-28T03:24:52.862Z",
+  "generated_at": "2026-12-28T04:40:32.553Z",
   "items": [
+    {
+      "id": "09c9bb0a0acec91d",
+      "title": "Taiwanese Inventions Find a Home in the Museum: NSTM’s Collection of National Invention and Creation Award-Winning Entries Surpasses 100",
+      "url": "https://www.tipo.gov.tw/en/tipo2/856-105909.html",
+      "source_id": "tipo",
+      "published_at": "2026-12-28T04:40:32.553Z",
+      "fetched_at": "2026-12-28T04:40:32.553Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true
+    },
+    {
+      "id": "8b5c9bf36718d07f",
+      "title": "TIPO’s Integrated Patent Search Service Now Offers Taiwan Patent Searches and Exclusive Member Features",
+      "url": "https://www.tipo.gov.tw/en/tipo2/856-105908.html",
+      "source_id": "tipo",
+      "published_at": "2026-12-28T04:40:32.553Z",
+      "fetched_at": "2026-12-28T04:40:32.553Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true
+    },
     {
       "id": "388dd865e457a2de",
       "title": "NEXT IS NOW: Patent-Driven Innovation for a Global Future — TIPO Helps Startups in Taiwan Go Global",
@@ -85,6 +115,21 @@
       "forum": "media",
       "jurisdiction": "us",
       "type": "commentary"
+    },
+    {
+      "id": "87e3421e57046538",
+      "title": "अटल बाल हिन्दी कविता प्रतियोगिता 2026 परिणाम",
+      "url": "https://ipindia.gov.in/dynamic/news-details/178",
+      "source_id": "ipindia-news",
+      "published_at": "2026-12-24T18:30:00.000Z",
+      "fetched_at": "2026-12-28T04:40:32.553Z",
+      "right": [
+        "other"
+      ],
+      "forum": "ip-office",
+      "jurisdiction": "in",
+      "type": "notice",
+      "date_only": true
     },
     {
       "id": "45b67b94f6ba8a54",
