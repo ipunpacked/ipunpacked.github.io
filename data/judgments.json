@@ -2304,7 +2304,15 @@
   ],
   "state": {
     "delhi-hc-judgments": {
-      "waiting": [],
+      "waiting": [
+        {
+          "file": "PMS16122026RFAC2842026_152152.pdf",
+          "url": "https://delhihighcourt.nic.in/app/showFileJudgment/PMS16122026RFAC2842026_152152.pdf",
+          "case_no": "RFA(COMM) 284/2026",
+          "decided_on": "2026-12-16",
+          "parties": "SNV Aviation Pvt Ltd v. ABS Tour and Travels"
+        }
+      ],
       "checked": [
         "JIS21122026SC3272026_205131.pdf",
         "77921122026RFAC3892025_170952.pdf",
