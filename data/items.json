@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-29T16:50:10.652Z",
+  "generated_at": "2026-12-29T17:45:35.380Z",
   "items": [
+    {
+      "id": "62ca20f000a9fd0d",
+      "title": "INPI inicia nova fase do Trâmite Prioritário de Marcas em janeiro de 2027",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-inicia-nova-fase-do-tramite-prioritario-de-marcas-em-janeiro-de-2027",
+      "source_id": "inpi-br",
+      "published_at": "2026-12-29T17:45:35.380Z",
+      "fetched_at": "2026-12-29T17:45:35.380Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true,
+      "lang": "pt"
+    },
+    {
+      "id": "736916f2ae67d35d",
+      "title": "Beyond Inventorship: Building a Documentation Standard for AI-Assisted Innovation",
+      "url": "https://ipwatchdog.com/2026/12/29/beyond-inventorship-building-a-documentation-standard-for-ai-assisted-innovation",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-29T17:15:35.000Z",
+      "fetched_at": "2026-12-29T17:45:35.380Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
     {
       "id": "b50127dbc6838d23",
       "title": "The Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026: passed by the Rajya Sabha",
@@ -4278,20 +4308,6 @@
       "jurisdiction": "other",
       "type": "notice",
       "date_only": true
-    },
-    {
-      "id": "55eb93b5d59f5fff",
-      "title": "One Year After Ex parte Desjardins at the PTAB: Did Squires’ Power Move Have Any Impact?",
-      "url": "https://ipwatchdog.com/2026/11/29/one-year-after-ex-parte-desjardins-at-the-ptab-did-squires-power-move-have-any-impact",
-      "source_id": "ipwatchdog",
-      "published_at": "2026-11-29T17:15:31.000Z",
-      "fetched_at": "2026-12-27T14:12:27.211Z",
-      "right": [
-        "other"
-      ],
-      "forum": "media",
-      "jurisdiction": "us",
-      "type": "commentary"
     },
     {
       "id": "81a4fa9571d0753e",
