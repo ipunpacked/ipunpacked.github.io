@@ -1,6 +1,35 @@
 {
-  "generated_at": "2026-12-29T07:19:06.009Z",
+  "generated_at": "2026-12-29T08:32:26.449Z",
   "items": [
+    {
+      "id": "e5bfbe5b44ad2a15",
+      "title": "Designs Bill 2026 Covers App Icons, GI Bill Ends Ten-Year Renewal Rule",
+      "url": "https://lawchakra.in/legal-updates/designs-bill-2026",
+      "source_id": "lawchakra",
+      "published_at": "2026-12-29T07:56:53.000Z",
+      "fetched_at": "2026-12-29T08:32:26.449Z",
+      "right": [
+        "design",
+        "gi"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
+    {
+      "id": "c8f013dbac79d52f",
+      "title": "SpicyIP Bells & Whistles: IP Events and Opportunities (29.12.2026)",
+      "url": "https://spicyip.com/2026/12/spicyip-bells-whistles-ip-events-and-opportunities-29-12-2026.html",
+      "source_id": "spicyip",
+      "published_at": "2026-12-29T07:31:24.000Z",
+      "fetched_at": "2026-12-29T08:32:26.449Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
     {
       "id": "7a6dbae3706914ba",
       "title": "The UPC’s Success Is Arbitration’s Best Argument: What Happens to the Award?",
