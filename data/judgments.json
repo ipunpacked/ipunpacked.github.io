@@ -430,7 +430,7 @@
       "court": "Delhi High Court",
       "forum": "hc-delhi",
       "decided_on": "2026-12-21",
-      "reported_on": null,
+      "reported_on": "2026-12-30",
       "case_no": "CS(COMM) 327/2026",
       "bench": "Justice Jyoti Singh",
       "rights": [
@@ -440,10 +440,16 @@
         {
           "kind": "official",
           "url": "https://delhihighcourt.nic.in/app/showFileJudgment/JIS21122026SC3272026_205131.pdf"
+        },
+        {
+          "kind": "report",
+          "url": "https://thebarbulletin.com/delhi-hc-erzl-enerzal-trademark-infringement/",
+          "name": "The Bar Bulletin"
         }
       ],
       "found_by": [
-        "delhi-hc-judgments"
+        "delhi-hc-judgments",
+        "bar-bulletin"
       ],
       "found_at": "2026-12-26T07:49:38.285Z"
     },

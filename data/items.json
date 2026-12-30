@@ -1,6 +1,35 @@
 {
-  "generated_at": "2026-12-30T03:53:50.997Z",
+  "generated_at": "2026-12-30T04:56:42.509Z",
   "items": [
+    {
+      "id": "b2d7a6cbb2959472",
+      "title": "Notice: Patent Journal special notices: 7180",
+      "url": "https://www.gov.uk/government/publications/patent-journal-special-notices-7180",
+      "source_id": "ukipo",
+      "published_at": "2026-12-30T04:30:04.000Z",
+      "fetched_at": "2026-12-30T04:56:42.509Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "uk",
+      "type": "notice",
+      "updated": true
+    },
+    {
+      "id": "44359f833ad1f527",
+      "title": "Delhi HC Restrains Johnson & Johnson From Using ‘ERZL’ Mark, Finds It Deceptively Similar To FDC’s ‘ENERZAL’",
+      "url": "https://thebarbulletin.com/delhi-hc-erzl-enerzal-trademark-infringement",
+      "source_id": "bar-bulletin",
+      "published_at": "2026-12-30T04:23:56.000Z",
+      "fetched_at": "2026-12-30T04:56:42.509Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
     {
       "id": "62ca20f000a9fd0d",
       "title": "INPI inicia nova fase do Trâmite Prioritário de Marcas em janeiro de 2027",
