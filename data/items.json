@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:09:59.496Z",
+  "generated_at": "2026-12-30T09:21:51.379Z",
   "items": [
     {
       "id": "1e8d9b346e905a1c",
@@ -4278,21 +4278,6 @@
       "forum": "media",
       "jurisdiction": "eu",
       "type": "commentary"
-    },
-    {
-      "id": "0f9c2f52eaac2253",
-      "title": "PUBLICATION N° 22DM / 2026 du 30 Novembre 2026",
-      "url": "https://oapi.int/2026/11/30/publication-n-22dm-2026-du-30-decembre-2026",
-      "source_id": "oapi",
-      "published_at": "2026-11-30T09:05:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "lang": "fr"
     },
     {
       "id": "81a4fa9571d0753e",
