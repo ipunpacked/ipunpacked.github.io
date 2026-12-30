@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-30T13:37:50.002Z",
+  "generated_at": "2026-12-30T14:28:48.556Z",
   "items": [
+    {
+      "id": "9ae586750e4de37f",
+      "title": "INPI publica relatório de indisponibilidade referente a 29 de dezembro",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-publica-relatorio-de-indisponibilidade-de-sistemas-referente-a-29-de-dezembro",
+      "source_id": "inpi-br",
+      "published_at": "2026-12-30T14:28:48.556Z",
+      "fetched_at": "2026-12-30T14:28:48.556Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true,
+      "lang": "pt"
+    },
+    {
+      "id": "d6b8fe6dd41542a0",
+      "title": "SpicyIP Tidbit: GI Amendment Bill Passed in RS; Trade Marks and Designs Amendment Bills Referred to Parliamentary Standing Committee",
+      "url": "https://spicyip.com/2026/12/spicyip-tidbit-gi-amendment-bill-passed-trade-marks-and-designs-amendment-bills-referred-to-parliamentary-standing-committee.html",
+      "source_id": "spicyip",
+      "published_at": "2026-12-30T14:06:42.000Z",
+      "fetched_at": "2026-12-30T14:28:48.556Z",
+      "right": [
+        "trademark",
+        "gi"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
+    {
+      "id": "b4b357a7906ba39c",
+      "title": "[Part II] Papering Over The Cracks: Does HUL v. Kwick Living Solve IP Jurisdiction?",
+      "url": "https://spicyip.com/2026/12/part-ii-papering-over-the-cracks-does-hul-v-kwick-living-solve-ip-jurisdiction.html",
+      "source_id": "spicyip",
+      "published_at": "2026-12-30T13:38:42.000Z",
+      "fetched_at": "2026-12-30T14:28:48.556Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
     {
       "id": "b636a6ac5d555681",
       "title": "INPI prorroga projeto de Gestão de Qualidade de Dados por seis meses",
