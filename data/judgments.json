@@ -2334,15 +2334,7 @@
   ],
   "state": {
     "delhi-hc-judgments": {
-      "waiting": [
-        {
-          "file": "78309122026FAC1382025_140742.pdf",
-          "url": "https://delhihighcourt.nic.in/app/showFileJudgment/78309122026FAC1382025_140742.pdf",
-          "case_no": "FAO(OS) (COMM) 138/2025",
-          "decided_on": "2026-12-09",
-          "parties": "Shyama Prasad Mukherjee College (FOR Women) v. Harcharan Dass Gupta & Anr."
-        }
-      ],
+      "waiting": [],
       "checked": [
         "JIS21122026SC3272026_205131.pdf",
         "77921122026RFAC3892025_170952.pdf",
@@ -2359,9 +2351,10 @@
         "PMS01122026RFAC7942026_181916.pdf",
         "PMS01122026RFAC2532026_170728.pdf",
         "75930112026FAOC1132024_171133.pdf",
-        "PMS16122026RFAC2842026_152152.pdf"
+        "PMS16122026RFAC2842026_152152.pdf",
+        "78309122026FAC1382025_140742.pdf"
       ],
-      "last": "list"
+      "last": "judgment"
     },
     "spicyip": {},
     "bar-bulletin": {},
