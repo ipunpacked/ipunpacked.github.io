@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-30T12:14:34.190Z",
+  "generated_at": "2026-12-30T13:37:50.002Z",
   "items": [
+    {
+      "id": "b636a6ac5d555681",
+      "title": "INPI prorroga projeto de Gestão de Qualidade de Dados por seis meses",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-prorroga-projeto-de-gestao-de-qualidade-de-dados-por-seis-meses",
+      "source_id": "inpi-br",
+      "published_at": "2026-12-30T13:37:50.002Z",
+      "fetched_at": "2026-12-30T13:37:50.002Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true,
+      "lang": "pt"
+    },
+    {
+      "id": "c732dd836ff69089",
+      "title": "[Part I] Papering Over The Cracks: Does HUL v. Kwick Living Solve IP Jurisdiction?",
+      "url": "https://spicyip.com/2026/12/papering-over-the-cracks-does-hul-v-kwick-living-solve-ip-jurisdiction.html",
+      "source_id": "spicyip",
+      "published_at": "2026-12-30T13:09:55.000Z",
+      "fetched_at": "2026-12-30T13:37:50.002Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
     {
       "id": "b81b42bb0b77d245",
       "title": "Delhi HC Protects Journalist Shubhankar Mishra’s Personality Rights, Orders Removal of Fake Social Media Accounts and Impersonating Content Within 72 Hours",
