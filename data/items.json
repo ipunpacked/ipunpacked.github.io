@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-30T14:28:48.556Z",
+  "generated_at": "2026-12-30T15:23:06.126Z",
   "items": [
+    {
+      "id": "6b258c65b4ff1a7d",
+      "title": "Prescribed days at CIPO in 2027",
+      "url": "https://www.ised-isde.canada.ca/site/canadian-intellectual-property-office/en/prescribed-days-cipo-2027",
+      "source_id": "cipo",
+      "published_at": "2026-12-30T15:23:06.126Z",
+      "fetched_at": "2026-12-30T15:23:06.126Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true
+    },
     {
       "id": "9ae586750e4de37f",
       "title": "INPI publica relatório de indisponibilidade referente a 29 de dezembro",
