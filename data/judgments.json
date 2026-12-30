@@ -1,6 +1,30 @@
 {
   "judgments": [
     {
+      "id": "a6142b5ac9e9b5d2",
+      "parties": "Shubhankar Mishra v. John Doe/ Ashok Kumar",
+      "court": "Delhi High Court",
+      "forum": "hc-delhi",
+      "decided_on": null,
+      "reported_on": "2026-12-30",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "copyright"
+      ],
+      "links": [
+        {
+          "kind": "report",
+          "url": "https://thebarbulletin.com/delhi-hc-journalist-personality-rights/",
+          "name": "The Bar Bulletin"
+        }
+      ],
+      "found_by": [
+        "bar-bulletin"
+      ],
+      "found_at": "2026-12-30T10:20:44.269Z"
+    },
+    {
       "id": "1d076db11b4c1566",
       "parties": "M/s Deep Chand Arya Industries v. M/s Kranti Soap Pvt. Ltd. & Ors.",
       "court": "Delhi High Court",
@@ -2310,7 +2334,15 @@
   ],
   "state": {
     "delhi-hc-judgments": {
-      "waiting": [],
+      "waiting": [
+        {
+          "file": "78309122026FAC1382025_140742.pdf",
+          "url": "https://delhihighcourt.nic.in/app/showFileJudgment/78309122026FAC1382025_140742.pdf",
+          "case_no": "FAO(OS) (COMM) 138/2025",
+          "decided_on": "2026-12-09",
+          "parties": "Shyama Prasad Mukherjee College (FOR Women) v. Harcharan Dass Gupta & Anr."
+        }
+      ],
       "checked": [
         "JIS21122026SC3272026_205131.pdf",
         "77921122026RFAC3892025_170952.pdf",
