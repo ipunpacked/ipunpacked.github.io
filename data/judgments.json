@@ -894,7 +894,7 @@
       "case_no": "",
       "bench": "",
       "rights": [
-        "other"
+        "trademark"
       ],
       "links": [
         {
@@ -905,10 +905,16 @@
           "kind": "report",
           "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-21-december-27.html",
           "name": "SpicyIP"
+        },
+        {
+          "kind": "report",
+          "url": "https://thebarbulletin.com/delhi-hc-meta-instagram-reel-removal/",
+          "name": "The Bar Bulletin"
         }
       ],
       "found_by": [
-        "spicyip"
+        "spicyip",
+        "bar-bulletin"
       ],
       "found_at": "2026-12-28T07:25:06.848Z"
     },
