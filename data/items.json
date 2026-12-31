@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-31T20:13:56.280Z",
+  "generated_at": "2026-12-31T22:12:02.028Z",
   "items": [
+    {
+      "id": "8f048250af76637e",
+      "title": "Judge Martinez affirms Copyright Office’s denial of registration to Jason Allen’s prompt-engineered visual work Théâtre D’opéra Spatial. Allen v. Perlmutter decision PDF",
+      "url": "https://chatgptiseatingtheworld.com/2026/12/31/judge-martinez-affirms-copyright-offices-denial-of-registration-to-jason-allens-prompt-engineered-visual-work-theatre-dopera-spatial",
+      "source_id": "chatgpt-eating",
+      "published_at": "2026-12-31T21:31:56.000Z",
+      "fetched_at": "2026-12-31T22:12:02.028Z",
+      "right": [
+        "copyright"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
     {
       "id": "a1fe37fc9bbed753",
       "title": "Hikma, the PTAB Pendulum and AI Adjustments: What Mattered in 2026 IP News",
@@ -4405,34 +4419,6 @@
       "jurisdiction": "other",
       "type": "notice",
       "lang": "fr"
-    },
-    {
-      "id": "faee85053c5c680f",
-      "title": "Decisions of the Commissioner – November 2026",
-      "url": "https://www.iponz.govt.nz/news/decisions-of-the-commissioner-november-2026",
-      "source_id": "iponz",
-      "published_at": "2026-12-01T22:00:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice"
-    },
-    {
-      "id": "579bdc793f24d5dd",
-      "title": "Update to Trade Mark practice guidelines",
-      "url": "https://www.iponz.govt.nz/news/update-to-trade-mark-practice-guidelines-2026",
-      "source_id": "iponz",
-      "published_at": "2026-12-01T22:00:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "trademark"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice"
     },
     {
       "id": "81a4fa9571d0753e",
