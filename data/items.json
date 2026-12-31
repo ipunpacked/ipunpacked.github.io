@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-31T12:17:05.364Z",
+  "generated_at": "2026-12-31T13:37:10.326Z",
   "items": [
+    {
+      "id": "a58ebe18a81618b7",
+      "title": "PUBLICATION N° 10 BR / 2026 du 31 Decembre 2026",
+      "url": "https://oapi.int/2026/12/31/publication-n-10-br-2026-du-31-decembre-2026",
+      "source_id": "oapi",
+      "published_at": "2026-12-31T12:53:55.000Z",
+      "fetched_at": "2026-12-31T13:37:10.326Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "lang": "fr"
+    },
     {
       "id": "af0481bff0113d38",
       "title": "Public Notice: Invitation of Suggestions/Comments from Stakeholders on the Draft Trade Marks (Amendment) Rules, 2026",
