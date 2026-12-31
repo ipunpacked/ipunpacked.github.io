@@ -1,6 +1,35 @@
 {
-  "generated_at": "2026-12-31T08:15:47.725Z",
+  "generated_at": "2026-12-31T09:22:55.164Z",
   "items": [
+    {
+      "id": "5cd845e336218e5f",
+      "title": "Guangdong/Hong Kong Expert Group on Protection of Intellectual Property Rights takes forward co-operation projects",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100481.htm?fontSize=1",
+      "source_id": "hk-press",
+      "published_at": "2026-12-31T09:22:55.164Z",
+      "fetched_at": "2026-12-31T09:22:55.164Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true
+    },
+    {
+      "id": "6cdb80b322e72574",
+      "title": "Minor Variation Did Not Alter Essential Shape; Delhi HC Restrains Topline Home Appliances From Selling Pressure Cookers Infringing TTK Prestige’s Registered Design",
+      "url": "https://thebarbulletin.com/pressure-cooker-design-infringement-delhi-hc",
+      "source_id": "bar-bulletin",
+      "published_at": "2026-12-31T08:17:37.000Z",
+      "fetched_at": "2026-12-31T09:22:55.164Z",
+      "right": [
+        "design"
+      ],
+      "forum": "media",
+      "jurisdiction": "in",
+      "type": "commentary"
+    },
     {
       "id": "08d8550772587512",
       "title": "Delhi High Court Directs Meta to Remove Instagram Reel Alleging Maggots in TOPS Ketchup Within 48 Hours, Cites Lack of Scientific Evidence",
