@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-31T00:59:33.862Z",
+  "generated_at": "2026-12-31T01:58:39.323Z",
   "items": [
+    {
+      "id": "b37b825bae1acd48",
+      "title": "CNIPA-INPI PPH Pilot Program Extended",
+      "url": "https://english.cnipa.gov.cn/art/2026/12/31/art_3090_209957.html",
+      "source_id": "cnipa",
+      "published_at": "2026-12-31T01:58:39.323Z",
+      "fetched_at": "2026-12-31T01:58:39.323Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "cn",
+      "type": "notice",
+      "date_only": true
+    },
     {
       "id": "1b48ceb26b786c96",
       "title": "Patent Exhaustion by Eminent Domain: Section 1498 and Induced Infringement in Arbutus v. Moderna",
