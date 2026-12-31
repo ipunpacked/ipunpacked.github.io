@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-31T10:23:02.842Z",
+  "generated_at": "2026-12-31T11:20:16.631Z",
   "items": [
+    {
+      "id": "af0481bff0113d38",
+      "title": "Public Notice: Invitation of Suggestions/Comments from Stakeholders on the Draft Trade Marks (Amendment) Rules, 2026",
+      "url": "https://ipindia.gov.in/dynamic/news-details/181",
+      "source_id": "ipindia-news",
+      "published_at": "2026-12-31T11:20:16.631Z",
+      "fetched_at": "2026-12-31T11:20:16.631Z",
+      "right": [
+        "trademark"
+      ],
+      "forum": "ip-office",
+      "jurisdiction": "in",
+      "type": "consultation",
+      "date_only": true
+    },
     {
       "id": "2566b7d8f075551d",
       "title": "A Look Back at India’s Top IP Developments of 2026",
@@ -4390,21 +4405,6 @@
       "type": "notice",
       "date_only": true,
       "lang": "pt"
-    },
-    {
-      "id": "a29883ab58425691",
-      "title": "COMMUNIQUE DE PRESSE : 66e Session Ordinaire du CONSEIL D’ADMINISTRATION DE L’OAPI",
-      "url": "https://oapi.int/2026/12/01/communique-de-presse-66e-session-ordinaire-du-conseil-dadministration-de-loapi",
-      "source_id": "oapi",
-      "published_at": "2026-12-01T10:55:37.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "lang": "fr"
     },
     {
       "id": "81a4fa9571d0753e",
