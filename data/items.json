@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:15:11.904Z",
+  "generated_at": "2026-12-31T19:22:06.332Z",
   "items": [
     {
       "id": "a1fe37fc9bbed753",
@@ -4433,53 +4433,6 @@
       "forum": "foreign",
       "jurisdiction": "other",
       "type": "notice"
-    },
-    {
-      "id": "fe70bb21e372bcc8",
-      "title": "IRDI Opposition Board for December 2026",
-      "url": "https://ipindia.gov.in/dynamic/news-details/166",
-      "source_id": "ipindia-news",
-      "published_at": "2026-12-01T18:30:00.000Z",
-      "fetched_at": "2026-12-20T11:47:52.222Z",
-      "right": [
-        "other"
-      ],
-      "forum": "ip-office",
-      "jurisdiction": "in",
-      "type": "notice",
-      "date_only": true
-    },
-    {
-      "id": "3f6130747c6bfdcb",
-      "title": "INPI divulga nova página de legislação de patentes",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-divulga-nova-pagina-de-legislacao-de-patentes",
-      "source_id": "inpi-br",
-      "published_at": "2026-12-01T18:30:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "patent"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "date_only": true,
-      "lang": "pt"
-    },
-    {
-      "id": "ea2fa0e7b7f0bbcf",
-      "title": "INPI apresenta novo Fale Conosco em encontro com usuários",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-apresenta-novo-fale-conosco-em-encontro-com-usuarios",
-      "source_id": "inpi-br",
-      "published_at": "2026-12-01T18:30:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "date_only": true,
-      "lang": "pt"
     },
     {
       "id": "81a4fa9571d0753e",
