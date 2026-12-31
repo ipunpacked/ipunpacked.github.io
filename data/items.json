@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-31T16:22:54.122Z",
+  "generated_at": "2026-12-31T18:15:11.904Z",
   "items": [
+    {
+      "id": "a1fe37fc9bbed753",
+      "title": "Hikma, the PTAB Pendulum and AI Adjustments: What Mattered in 2026 IP News",
+      "url": "https://ipwatchdog.com/2026/12/31/hikma-the-ptab-pendulum-and-ai-adjustments-what-mattered-in-2026-ip-news",
+      "source_id": "ipwatchdog",
+      "published_at": "2026-12-31T17:15:50.000Z",
+      "fetched_at": "2026-12-31T18:15:11.904Z",
+      "right": [
+        "other"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
     {
       "id": "7ded524dcad9efe2",
       "title": "Superintendência Regional Centro-Oeste não terá expediente nos dias 4 e 5 de janeiro",
@@ -16,6 +30,20 @@
       "type": "notice",
       "date_only": true,
       "lang": "pt"
+    },
+    {
+      "id": "026facbcc8702d2d",
+      "title": "Patents per R&D Dollar Have Dropped by Half Since 2015-2017: Data on US Public Companies",
+      "url": "https://patentlyo.com/patent/2026/12/patents-per-rd-dollar-have-dropped-by-half-since-2015-2017-data-on-us-public-companies.html",
+      "source_id": "patently-o",
+      "published_at": "2026-12-31T15:12:31.000Z",
+      "fetched_at": "2026-12-31T18:15:11.904Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
     },
     {
       "id": "5e17a269c9a25d52",
