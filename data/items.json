@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-31T14:30:23.744Z",
+  "generated_at": "2026-12-31T16:22:54.122Z",
   "items": [
+    {
+      "id": "7ded524dcad9efe2",
+      "title": "Superintendência Regional Centro-Oeste não terá expediente nos dias 4 e 5 de janeiro",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/superintendencia-regional-centro-oeste-nao-tera-expediente-nos-dias-4-e-5-de-janeiro",
+      "source_id": "inpi-br",
+      "published_at": "2026-12-31T16:22:54.122Z",
+      "fetched_at": "2026-12-31T16:22:54.122Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "other",
+      "type": "notice",
+      "date_only": true,
+      "lang": "pt"
+    },
     {
       "id": "5e17a269c9a25d52",
       "title": "INPI prorroga prazo para contribuições sobre registro de jogos eletrônicos",
