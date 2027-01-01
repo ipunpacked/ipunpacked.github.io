@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-31T22:12:02.028Z",
+  "generated_at": "2027-01-01T00:05:57.560Z",
   "items": [
+    {
+      "id": "a8a944bdced26cc7",
+      "title": "Intellectual property mediation",
+      "url": "https://www.gov.uk/guidance/intellectual-property-mediation",
+      "source_id": "ukipo",
+      "published_at": "2027-01-01T00:01:06.000Z",
+      "fetched_at": "2027-01-01T00:05:57.560Z",
+      "right": [
+        "other"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "uk",
+      "type": "notice",
+      "updated": true
+    },
     {
       "id": "8f048250af76637e",
       "title": "Judge Martinez affirms Copyright Office’s denial of registration to Jason Allen’s prompt-engineered visual work Théâtre D’opéra Spatial. Allen v. Perlmutter decision PDF",
