@@ -1,6 +1,21 @@
 {
-  "generated_at": "2027-01-01T12:52:32.735Z",
+  "generated_at": "2027-01-01T13:56:56.507Z",
   "items": [
+    {
+      "id": "9c77d47c9a63199c",
+      "title": "Guidance: Patents: Manual of Patent Practice",
+      "url": "https://www.gov.uk/government/publications/patents-manual-of-patent-practice",
+      "source_id": "ukipo",
+      "published_at": "2027-01-01T13:00:00.000Z",
+      "fetched_at": "2027-01-01T13:56:56.507Z",
+      "right": [
+        "patent"
+      ],
+      "forum": "foreign",
+      "jurisdiction": "uk",
+      "type": "notice",
+      "updated": true
+    },
     {
       "id": "3fc34b6046be95bf",
       "title": "Technical Internship Programme instituted in the IT Office from 02.01.2027 to 15.01.2027",
