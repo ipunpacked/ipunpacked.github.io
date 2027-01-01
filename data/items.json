@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:37:34.541Z",
+  "generated_at": "2027-01-01T18:46:27.161Z",
   "items": [
     {
       "id": "9c77d47c9a63199c",
@@ -4401,69 +4401,6 @@
       "forum": "media",
       "jurisdiction": "eu",
       "type": "commentary"
-    },
-    {
-      "id": "adacf9a60d787bec",
-      "title": "Brasil e Uruguai assinam acordo inédito para criar Procedimento Acelerado de Tramitação de Marcas",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/brasil-e-uruguai-assinam-acordo-inedito-para-criar-procedimento-acelerado-de-tramitacao-de-marcas",
-      "source_id": "inpi-br",
-      "published_at": "2026-12-02T18:30:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "date_only": true,
-      "lang": "pt"
-    },
-    {
-      "id": "277f1a5e848558cf",
-      "title": "INPI participa de encontro do Mercosul sobre cooperação em propriedade intelectual",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-participa-de-encontro-do-mercosul-sobre-cooperacao-em-propriedade-intelectual",
-      "source_id": "inpi-br",
-      "published_at": "2026-12-02T18:30:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "date_only": true,
-      "lang": "pt"
-    },
-    {
-      "id": "e26dc0f7cc0c6902",
-      "title": "En la FIL Guadalajara, el IMPI presentó “Origen y destino”,",
-      "url": "https://www.gob.mx/impi/es/articulos/en-la-fil-guadalajara-el-impi-presento-origen-y-destino?idiom=es",
-      "source_id": "impi-mx",
-      "published_at": "2026-12-02T18:30:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "date_only": true,
-      "lang": "es"
-    },
-    {
-      "id": "85a95ae795c3dd1c",
-      "title": "Incubateurs sélectionnés dans le cadre de la mise œuvre du Mécanisme de financement de l’Invention et de l’innovation (AFINVENT)",
-      "url": "https://oapi.int/2026/12/02/incurbateurs-selectionnes-pour-afinvent",
-      "source_id": "oapi",
-      "published_at": "2026-12-02T17:46:33.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "lang": "fr"
     },
     {
       "id": "81a4fa9571d0753e",
