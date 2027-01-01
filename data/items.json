@@ -1,6 +1,21 @@
 {
-  "generated_at": "2027-01-01T10:48:32.814Z",
+  "generated_at": "2027-01-01T12:52:32.735Z",
   "items": [
+    {
+      "id": "3fc34b6046be95bf",
+      "title": "Technical Internship Programme instituted in the IT Office from 02.01.2027 to 15.01.2027",
+      "url": "https://ipindia.gov.in/dynamic/news-details/182",
+      "source_id": "ipindia-news",
+      "published_at": "2027-01-01T12:52:32.735Z",
+      "fetched_at": "2027-01-01T12:52:32.735Z",
+      "right": [
+        "other"
+      ],
+      "forum": "ip-office",
+      "jurisdiction": "in",
+      "type": "notice",
+      "date_only": true
+    },
     {
       "id": "a8a944bdced26cc7",
       "title": "Intellectual property mediation",
