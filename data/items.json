@@ -1,6 +1,20 @@
 {
-  "generated_at": "2027-01-02T13:45:47.719Z",
+  "generated_at": "2027-01-02T14:36:19.591Z",
   "items": [
+    {
+      "id": "af03f11121672ef7",
+      "title": "2027 Predictions: we’ll hit 364 Copyright Suits v. AI companies, with 181 new suits in 2027",
+      "url": "https://chatgptiseatingtheworld.com/2027/01/02/2027-predictions-well-hit-364-copyright-suits-v-ai-companies-with-181-new-suits-in-2027",
+      "source_id": "chatgpt-eating",
+      "published_at": "2027-01-02T14:06:10.000Z",
+      "fetched_at": "2027-01-02T14:36:19.591Z",
+      "right": [
+        "copyright"
+      ],
+      "forum": "media",
+      "jurisdiction": "us",
+      "type": "commentary"
+    },
     {
       "id": "4a23bc48c09ef7b2",
       "title": "OpenAI mounts vigorous reply to strike untimely expert opinions of Drs. Tom Goldstein, Emily Wenger",
@@ -4414,21 +4428,6 @@
       "type": "notice",
       "date_only": true,
       "lang": "pt"
-    },
-    {
-      "id": "57ec148daab990e9",
-      "title": "Guidance: Protecting Intellectual Property Rights on e-commerce stores",
-      "url": "https://www.gov.uk/government/publications/protecting-intellectual-property-rights-on-e-commerce-stores",
-      "source_id": "ukipo",
-      "published_at": "2026-12-03T14:04:20.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "uk",
-      "type": "notice",
-      "updated": true
     },
     {
       "id": "81a4fa9571d0753e",
