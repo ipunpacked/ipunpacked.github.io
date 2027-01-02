@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:03:25.211Z",
+  "generated_at": "2027-01-02T18:44:03.045Z",
   "items": [
     {
       "id": "af03f11121672ef7",
@@ -4397,37 +4397,6 @@
       "forum": "foreign",
       "jurisdiction": "eu",
       "type": "commentary"
-    },
-    {
-      "id": "8c52aa000000de26",
-      "title": "A Journey Through Eastern Jiangxi: Porcelain Heritage, Natural Beauty and Local Delights",
-      "url": "https://english.cnipa.gov.cn/art/2026/12/4/art_3090_209561.html",
-      "source_id": "cnipa",
-      "published_at": "2026-12-03T18:30:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "cn",
-      "type": "notice",
-      "date_only": true
-    },
-    {
-      "id": "1e8b8651fbadd646",
-      "title": "INPI lança versão beta da RPI Online para consulta das publicações da revista",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-lanca-versao-beta-da-rpi-online",
-      "source_id": "inpi-br",
-      "published_at": "2026-12-03T18:30:00.000Z",
-      "fetched_at": "2026-12-26T05:33:00.109Z",
-      "right": [
-        "other"
-      ],
-      "forum": "foreign",
-      "jurisdiction": "other",
-      "type": "notice",
-      "date_only": true,
-      "lang": "pt"
     },
     {
       "id": "81a4fa9571d0753e",
