@@ -16,7 +16,9 @@ export interface RecentJudgment {
   parties: string; court: string; forum: Forum; rights: Right[];
   decidedOn: string | null;   // "YYYY-MM-DD"; null when only the report's date is known
   reportedOn: string | null;
-  caseNo: string; bench: string; links: JudgmentLink[];
+  caseNo: string; bench: string;
+  links: JudgmentLink[];      // may be empty: then courtPage says where to look the order up
+  courtPage?: string;
   foundAt: string | null;     // when the finder first saw it; null for hand-added summaries
   summary?: { href: string; held: string };       // our longer, hand-reviewed page about it
   brief?: { text: string; reviewedOn: string };   // one or two AI-assisted sentences, approved by the owner
@@ -26,13 +28,24 @@ interface Stored {
   case_no: string; bench: string; links: JudgmentLink[]; found_at: string;
 }
 
+// Since 28 December 2026 the open dataset refuses to open single orders, so links to its copies are dead.
+// They stay in data/judgments.json (the finder recognises a judgment by them) but are never shown.
+const shown = (links: JudgmentLink[]) => links.filter((l) => l.kind !== 'dataset');
+/** Each court's own page for finding an order. */
+const COURT_PAGE: Partial<Record<Forum, string>> = {
+  'hc-madras': 'https://mhc.tn.gov.in/judis/',
+  'hc-delhi': 'https://delhihighcourt.nic.in/app/case-number',
+  'hc-calcutta': 'https://www.calcuttahighcourt.gov.in/highcourt_order_search',
+};
+
 const BRIEFS = new Map(briefs.summaries.map((s) => [s.id, { text: s.text, reviewedOn: s.reviewed_on }]));
 
 /** Every IP judgment we know of, newest first. */
 export async function getRecentJudgments(): Promise<RecentJudgment[]> {
   const list: RecentJudgment[] = (raw.judgments as Stored[]).map((j) => ({
     parties: j.parties, court: j.court, forum: j.forum as Forum, rights: j.rights as Right[],
-    decidedOn: j.decided_on, reportedOn: j.reported_on, caseNo: j.case_no, bench: j.bench, links: j.links, foundAt: j.found_at, brief: BRIEFS.get(j.id),
+    decidedOn: j.decided_on, reportedOn: j.reported_on, caseNo: j.case_no, bench: j.bench, links: shown(j.links), courtPage: COURT_PAGE[j.forum as Forum],
+    foundAt: j.found_at, brief: BRIEFS.get(j.id),
   }));
   for (const s of await getJudgments()) {
     const d = s.data;
@@ -71,7 +84,7 @@ export interface FinderCheck { name: string; ok: boolean; checkedAt: string | nu
 /** The places the finder reads, and how the last check went. */
 export function getFinderChecks(): FinderCheck[] {
   const statuses = getStatus().sources ?? [];
-  return (registry.sources as { id: string; name: string; finder?: string }[]).filter((s) => s.finder).map((s) => {
+  return (registry.sources as { id: string; name: string; finder?: string; enabled?: boolean }[]).filter((s) => s.finder && s.enabled !== false).map((s) => {
     const st = statuses.find((x) => x.id === s.id);
     return { name: s.name, ok: st?.status === 'ok', checkedAt: st?.checked_at ?? null };
   });

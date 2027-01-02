@@ -61,7 +61,9 @@ Light is the default for everyone; a toggle switches to dark, stored in localSto
   fetched_at, right[], forum, jurisdiction, type, summary (our own words, <= 200 chars, optional).
 - Never store or display more than a headline and our own one-line summary from news sites or blogs.
 - Judgments: link to the official court or IP India copy where we have it. The automatic list may link to
-  the Dattam Labs open dataset, Indian Kanoon or a news report instead, always labelled as such (owner's decision, 26 Dec 2026).
+  Indian Kanoon or a news report instead, always labelled as such (owner's decision, 26 Dec 2026).
+  The Dattam Labs dataset closed single orders on 28 Dec 2026: source off, its links hidden (src/lib/found.ts); those cases point to the
+  court's own search page. Switch on again only with Dattam Labs' written permission (owner's decision, 2 Jan 2027).
   Full summaries (src/content/judgments) always need the official copy. Never copy law-report headnotes.
 - The judgment finder publishes only facts the source gives (parties, court, date, case number, judge, right).
   Credit Dattam Labs (CC BY 4.0) wherever its data is shown; never visit the eCourts portal (it has a CAPTCHA).

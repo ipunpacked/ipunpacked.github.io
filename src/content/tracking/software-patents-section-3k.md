@@ -15,14 +15,14 @@ entries:
     text: "The Madras High Court (Senthilkumar Ramamoorthy J.) orders Ab Initio's data-lineage application to proceed to grant. (Summary and extracts on Ali on Patents.)"
     url: "https://aop.onl/ab-initio-mad/"
   - date: 2026-01-28
-    text: "A Delhi Division Bench upholds the interim injunction against Canva: FAO(OS)(COMM) 211/2023. (Date from the Madras judgment.)"
-    url: "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2026/court=33_10/bench=hc_cis_mas/HCMA010851232024_1_2026-12-15.pdf"
+    text: "A Delhi Division Bench upholds the interim injunction against Canva: FAO(OS)(COMM) 211/2023. (Copy on Indian Kanoon.)"
+    url: "https://indiankanoon.org/doc/95998423/"
   - date: 2026-07-21
     text: "The Supreme Court appoints an amicus curiae in Motupalli's petition, Khurana & Khurana reports. It was on the advance list for 26 October 2026; we found no report of the result."
     url: "https://www.khuranaandkhurana.com/supreme-court-amicus-review-in-the-human-ai-integration-patent-dispute"
   - date: 2026-12-15
-    text: "The Madras High Court revokes the patent asserted against Canva: CMA(PT) No. 55 of 2024."
-    url: "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2026/court=33_10/bench=hc_cis_mas/HCMA010851232024_1_2026-12-15.pdf"
+    text: "The Madras High Court revokes the patent asserted against Canva: CMA(PT) No. 55 of 2024. (Report with the judgment attached, on The Bar Bulletin.)"
+    url: "https://thebarbulletin.com/madras-hc-revokes-multimedia-patent-software-technical-contribution/"
 added_on: 2026-12-26
 ai_assisted: true
 reviewed_on: 2026-12-26

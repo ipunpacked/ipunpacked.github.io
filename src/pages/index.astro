@@ -33,7 +33,7 @@ const speedRows = [
   },
   {
     speed: '10 min', label: 'Judgments to read', path: 'judgments/', photo: 'judgments' as const, count: judgments.length,
-    newest: judgments[0] && { title: judgments[0].parties, href: judgments[0].summary?.href ?? judgments[0].links[0].url },
+    newest: judgments[0] && { title: judgments[0].parties, href: judgments[0].summary?.href ?? judgments[0].links[0]?.url ?? url('judgments/') },
     emptyText: 'New judgments will appear here.',
   },
   {

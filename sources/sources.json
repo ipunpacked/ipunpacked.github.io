@@ -1304,7 +1304,8 @@
       "forum": "hc-other",
       "jurisdiction": "in",
       "verify": true,
-      "note": "Checked 26 Dec 2026: open data under CC BY 4.0, refreshed daily; it has no robots.txt. Used with the owner's approval, 26 Dec 2026."
+      "enabled": false,
+      "note": "Off: Since 28 December 2026 its robots.txt asks automated tools not to read it, and single orders can no longer be opened by the public, to protect personal details in them."
     },
     {
       "id": "livelaw-ai",

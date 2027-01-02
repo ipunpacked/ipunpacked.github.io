@@ -12,8 +12,8 @@ entries:
     text: "The Controller General lays down a process to revalidate decisions by contractual officers, Trilegal reports."
     url: "https://trilegal.com/knowledge_repository/trilegal-update-revalidation-of-trademark-orders-passed-by-contractual-officers/"
   - date: 2026-12-10
-    text: "The Madras High Court cancels registration No. 5855494 (SUSTAINIAM) because the officer who granted it was not competent: OP(TM) No. 49 of 2026."
-    url: "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2026/court=33_10/bench=hc_cis_mas/HCMA012371052026_1_2026-12-10.pdf"
+    text: "The Madras High Court cancels registration No. 5855494 (SUSTAINIAM) because the officer who granted it was not competent: OP(TM) No. 49 of 2026. (We have no copy to link to; the link opens the court's judgments page.)"
+    url: "https://mhc.tn.gov.in/judis/"
 added_on: 2026-12-26
 ai_assisted: true
 reviewed_on: 2026-12-26
