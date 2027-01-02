@@ -1,6 +1,30 @@
 {
   "judgments": [
     {
+      "id": "5499ccebad772e08",
+      "parties": "Koo Koo Entertainment Pvt Ltd v. Signet Hotels Pvt Ltd",
+      "court": "Bombay High Court",
+      "forum": "hc-bombay",
+      "decided_on": null,
+      "reported_on": "2027-01-02",
+      "case_no": "",
+      "bench": "",
+      "rights": [
+        "copyright"
+      ],
+      "links": [
+        {
+          "kind": "report",
+          "url": "https://thebarbulletin.com/bombay-hc-copyrighted-music-without-licence/",
+          "name": "The Bar Bulletin"
+        }
+      ],
+      "found_by": [
+        "bar-bulletin"
+      ],
+      "found_at": "2027-01-02T04:47:34.452Z"
+    },
+    {
       "id": "a6142b5ac9e9b5d2",
       "parties": "Shubhankar Mishra v. John Doe/ Ashok Kumar",
       "court": "Delhi High Court",
