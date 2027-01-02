@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:47:36.846Z",
+  "generated_at": "2027-01-02T09:38:58.063Z",
   "items": [
     {
       "id": "a496e6b30570f189",
@@ -4415,20 +4415,6 @@
       "jurisdiction": "uk",
       "type": "notice",
       "updated": true
-    },
-    {
-      "id": "bc25c93aed49cd23",
-      "title": "Public AI and EU Copyright: Preserving Space for Research",
-      "url": "https://legalblogs.wolterskluwer.com/copyright-blog/public-ai-and-eu-copyright-preserving-space-for-research",
-      "source_id": "kluwer-copyright",
-      "published_at": "2026-12-03T09:07:10.000Z",
-      "fetched_at": "2026-12-20T11:43:55.515Z",
-      "right": [
-        "copyright"
-      ],
-      "forum": "media",
-      "jurisdiction": "eu",
-      "type": "commentary"
     },
     {
       "id": "81a4fa9571d0753e",
